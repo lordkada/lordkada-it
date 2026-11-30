@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Alterego — the personal agent that acts only on your approval</title>
+  <meta name="description" content="Alterego is a personal agent: it follows your email and messages, keeps their context in your knowledge base and suggests how to act. It acts only after your explicit approval and runs at your home.">
+  <meta property="og:title" content="Alterego">
+  <meta property="og:description" content="The personal agent that follows your conversations, remembers the context and acts only on your approval.">
+  <meta property="og:url" content="https://lordkada.it/alterego/en/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://lordkada.it/alterego/assets/logo-512.png">
+  <link rel="canonical" href="https://lordkada.it/alterego/en/">
+  <link rel="alternate" hreflang="it" href="https://lordkada.it/alterego/">
+  <link rel="alternate" hreflang="en" href="https://lordkada.it/alterego/en/">
+  <link rel="alternate" hreflang="x-default" href="https://lordkada.it/alterego/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/alterego.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="./" aria-label="Alterego, home"><img class="brand-logo" src="../assets/logo.svg" alt="" width="30" height="30"><span class="brand-text">alterego</span></a>
+      <nav aria-label="Main">
+        <a href="#what">What it does</a>
+        <a href="#principles">Principles</a>
+        <a href="#google">Google data</a>
+        <a href="#status">Status</a>
+        <a href="privacy/">Privacy</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <a href="../" lang="it" hreflang="it">IT</a><span aria-hidden="true">·</span><a href="./" lang="en" hreflang="en" aria-current="page">EN</a>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Toggle light/dark theme">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow mono">Personal agent · in development</p>
+          <h1>Alterego</h1>
+          <p class="tagline">It reads, remembers, suggests. It acts only on your approval.</p>
+          <p class="lead">
+            Alterego is a personal assistant that follows your email and messages, keeps their context
+            in your <strong>knowledge base</strong> and suggests how to act: a reply, a calendar event,
+            a reminder. <strong>It does nothing without your explicit approval.</strong> It runs on a computer in your home,
+            the model behind it can be swapped, and no third-party app sees all your conversations.
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="#what">What it does</a>
+            <a class="btn" href="privacy/">Privacy policy</a>
+          </div>
+        </div>
+        <figure class="hero-logo">
+          <img src="../assets/logo.svg" width="220" height="220" alt="Alterego logo: a solid circle and its double">
+        </figure>
+      </div>
+    </section>
+
+    <section id="what" class="section alt">
+      <div class="wrap">
+        <h2><span class="mono num">01</span> What it does</h2>
+        <div class="cards">
+          <article class="card">
+            <p class="tag mono">reads</p>
+            <h3>Follows your conversations</h3>
+            <p>Email, messages and calendar: Alterego reads them for you, leaves out the noise and works out what really concerns you.</p>
+          </article>
+          <article class="card">
+            <p class="tag mono">remembers</p>
+            <h3>Keeps the context</h3>
+            <p>People, projects and decisions end up in your knowledge base, in notes you can read and correct, so context is not lost between one channel and the next.</p>
+          </article>
+          <article class="card">
+            <p class="tag mono">suggests</p>
+            <h3>You decide</h3>
+            <p>It suggests how to act and shows you a preview. It goes ahead only after your approval; what you let it do on its own is your choice, and always flagged.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="principles" class="section">
+      <div class="wrap">
+        <h2><span class="mono num">02</span> Principles</h2>
+        <div class="cards">
+          <article class="card">
+            <p class="tag mono">01</p>
+            <h3>Trust first, then autonomy</h3>
+            <p>An agent acting on your behalf has to earn every step: autonomy only where it is reliable and controllable.</p>
+          </article>
+          <article class="card">
+            <p class="tag mono">02</p>
+            <h3>At your home</h3>
+            <p>Alterego runs on a computer you control. Your data stays there: it does not go through a service run by its developer.</p>
+          </article>
+          <article class="card">
+            <p class="tag mono">03</p>
+            <h3>The model can be swapped</h3>
+            <p>The language model is a component, not the landlord: you choose which one to use, local ones included.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="google" class="section alt">
+      <div class="wrap two-col">
+        <h2><span class="mono num">03</span> Google data</h2>
+        <div class="prose">
+          <p>
+            If you connect it to your Google account, Alterego reads Gmail to keep the context of your conversations,
+            sends the emails you approve, and manages the Google Calendar events and Google Tasks reminders you ask for.
+            It does so from the computer it is installed on: the data is not sent to Alterego’s developer,
+            is not sold and is not used to train models.
+          </p>
+          <p>
+            Which permissions it asks for, why, and how to revoke them is in the <a href="privacy/">privacy policy</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="status" class="section">
+      <div class="wrap two-col">
+        <h2><span class="mono num">04</span> Status</h2>
+        <div>
+          <p class="note">
+            <strong>Alterego is in development</strong> and today I use it for myself. It is not yet available
+            to the public, nor released as open source. When there is news I will share it here and on
+            <a href="https://lordkada.medium.com/" rel="noopener">Medium</a>.
+          </p>
+          <p><a class="more" href="https://lordkada.it/en/">Who builds it: Carlo Alberto Degli Atti →</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap mono">
+      <span>© <span id="year">2026</span> Carlo Alberto Degli Atti</span>
+      <a href="privacy/">Privacy</a>
+      <a href="https://lordkada.it/en/">lordkada.it</a>
+    </div>
+  </footer>
+
+  <script src="../assets/alterego.js" defer></script>
+</body>
+</html>

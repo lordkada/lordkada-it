@@ -23,6 +23,10 @@ The site is a single page in two languages. The Italian version is the default; 
 - Concept (2000–2011, CEO, up to 12–15 people): myK, an Enterprise Feedback Management platform listed by Gartner in 2010 among the leading solutions. Exit: sold his shares to his partners.
 - Information Delivery Systems (1997–2000, CEO): Business Intelligence consulting boutique founded while at university, grew to 25–30 people. Exit: acquired by a larger company.
 
+## Projects
+
+- [Alterego](https://lordkada.it/alterego/en/): his personal AI agent, in development and not yet public; it follows email and messages, keeps their context in a knowledge base and acts only after his approval ([privacy policy](https://lordkada.it/alterego/en/privacy/))
+
 ## Elsewhere
 
 - [LinkedIn](https://www.linkedin.com/in/lordkada/)
