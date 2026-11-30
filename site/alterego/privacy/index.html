@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Informativa sulla privacy — Alterego</title>
+  <meta name="description" content="Come Alterego tratta i tuoi dati, compresi quelli di Gmail, Google Calendar e Google Tasks: cosa legge, perché, dove restano e come revocare l’accesso.">
+  <link rel="canonical" href="https://lordkada.it/alterego/privacy/">
+  <link rel="alternate" hreflang="it" href="https://lordkada.it/alterego/privacy/">
+  <link rel="alternate" hreflang="en" href="https://lordkada.it/alterego/en/privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://lordkada.it/alterego/en/privacy/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/alterego.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="../" aria-label="Alterego, inizio"><img class="brand-logo" src="../assets/logo.svg" alt="" width="30" height="30"><span class="brand-text">alterego</span></a>
+      <nav aria-label="Principale">
+        <a href="../#what">Cosa fa</a>
+        <a href="../#principles">Principi</a>
+        <a href="../#status">Stato</a>
+        <a href="./" aria-current="page">Privacy</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Lingua">
+        <a href="./" lang="it" hreflang="it" aria-current="page">IT</a><span aria-hidden="true">·</span><a href="../en/privacy/" lang="en" hreflang="en">EN</a>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Cambia tema chiaro/scuro">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero compact">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="wrap">
+        <p class="eyebrow mono">Alterego · Privacy</p>
+        <h1>Informativa sulla privacy</h1>
+        <p class="updated mono">Ultimo aggiornamento: 30 novembre 2026</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap legal">
+        <h2>In breve</h2>
+        <ul>
+          <li>Alterego gira su un computer scelto da te, non su un servizio gestito da chi lo sviluppa.</li>
+          <li>I dati che legge (anche quelli di Google) restano su quel computer: chi sviluppa Alterego non li riceve.</li>
+          <li>Non li vendiamo, non li usiamo per pubblicità e non li usiamo per addestrare modelli di intelligenza artificiale.</li>
+          <li>Puoi revocare l’accesso al tuo account Google in qualsiasi momento.</li>
+        </ul>
+
+        <h2>Chi è il titolare</h2>
+        <p>
+          Alterego è sviluppato da <strong>Carlo Alberto Degli Atti</strong>, Milano, Italia
+          (di seguito «noi»). Questa informativa riguarda l’applicazione Alterego e il suo accesso ai dati
+          del tuo account Google. Per qualsiasi domanda sulla privacy puoi scriverci ai recapiti indicati
+          in fondo alla pagina.
+        </p>
+        <p>
+          Poiché Alterego gira su un computer che controlli tu, sei tu a decidere quali account collegare e dove
+          tenere i dati: i dati trattati sul tuo computer restano sotto il tuo controllo.
+        </p>
+
+        <h2>Quali dati Google usa e perché</h2>
+        <p>Quando colleghi il tuo account Google, Alterego chiede solo questi permessi:</p>
+        <table class="scopes">
+          <thead><tr><th>Permesso</th><th>A cosa serve</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Gmail, sola lettura</strong><br><code>gmail.readonly</code></td><td>Leggere le email in arrivo, scartare quelle di rumore (newsletter, promozioni, notifiche automatiche) e conservare il contesto delle conversazioni nella tua base di conoscenza, così da proporti come rispondere.</td></tr>
+            <tr><td><strong>Gmail, invio</strong><br><code>gmail.send</code></td><td>Inviare le email che approvi dopo averne visto l’anteprima, oppure le risposte automatiche brevi che hai abilitato tu stesso per conversazioni precise; queste ultime sono segnalate come tali e te ne viene dato conto.</td></tr>
+            <tr><td><strong>Google Calendar, eventi</strong><br><code>calendar.events</code></td><td>Leggere i tuoi impegni per darti il contesto e segnalare i conflitti; creare, spostare o cancellare gli eventi che gli chiedi o che approvi.</td></tr>
+            <tr><td><strong>Google Tasks</strong><br><code>tasks</code></td><td>Creare e aggiornare i promemoria che gli chiedi o che approvi.</td></tr>
+          </tbody>
+        </table>
+        <p>
+          Alterego non legge le email che erano già nella casella prima del collegamento, a meno che tu non gli chieda
+          esplicitamente di importare la storia di una conversazione.
+        </p>
+
+        <h2>Dove restano i dati</h2>
+        <p>
+          Le email, gli eventi, i promemoria e le note che Alterego ne ricava sono conservati sul computer su cui è
+          installato, nella sua base dati e nella tua base di conoscenza. Il token di accesso a Google è salvato
+          sullo stesso computer, in un file leggibile solo dall’utente che esegue Alterego.
+          Nessun dato viene inviato a server gestiti da chi sviluppa Alterego.
+        </p>
+
+        <h2>Con chi li condivide</h2>
+        <p>
+          Per capire i messaggi e scrivere le proposte, Alterego invia il testo necessario al <strong>modello linguistico
+          che scegli tu</strong> nella configurazione: può girare sul tuo stesso computer oppure presso un fornitore
+          di tua scelta, alle condizioni di quel fornitore. Oltre a questo, i dati Google non sono condivisi con nessuno,
+          non sono venduti, non sono usati per pubblicità e non sono usati per sviluppare, migliorare o addestrare
+          modelli di intelligenza artificiale generici. Nessuna persona li legge, salvo te o i casi richiesti dalla legge.
+        </p>
+
+        <h2>Uso limitato</h2>
+        <p>
+          L’uso e il trasferimento ad altre applicazioni delle informazioni ricevute dalle API di Google da parte
+          di Alterego rispettano le
+          <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Norme sui dati utente dei servizi API di Google</a>,
+          inclusi i requisiti di uso limitato (<span lang="en">Limited Use</span>).
+        </p>
+
+        <h2>Per quanto tempo e come cancellarli</h2>
+        <ul>
+          <li>I dati restano sul tuo computer finché non li cancelli: puoi eliminare in ogni momento le note dalla tua base di conoscenza o l’intera cartella dati di Alterego.</li>
+          <li>Puoi revocare l’accesso di Alterego al tuo account Google dalla pagina
+            <a href="https://myaccount.google.com/permissions" rel="noopener">Account Google › App di terze parti con accesso all’account</a>.
+            Da quel momento Alterego non può più leggere né scrivere i tuoi dati Google.</li>
+        </ul>
+
+        <h2>Sicurezza</h2>
+        <p>
+          Le comunicazioni con Google avvengono in modo cifrato. Alterego chiede solo i permessi elencati sopra
+          e agisce a tuo nome solo dopo il tuo ok o entro le regole che hai abilitato tu.
+        </p>
+
+        <h2>Questo sito</h2>
+        <p>
+          Le pagine di Alterego su lordkada.it non usano cookie, strumenti di analisi o servizi di terzi.
+          Il browser ricorda solo la tua scelta tra tema chiaro e scuro, in locale.
+        </p>
+
+        <h2>Minori</h2>
+        <p>Alterego non è pensato per persone sotto i 16 anni.</p>
+
+        <h2>Modifiche</h2>
+        <p>
+          Se questa informativa cambia, la nuova versione sarà pubblicata su questa pagina con una nuova data
+          di aggiornamento. Se Alterego avrà bisogno di nuovi permessi Google, Google te li chiederà di nuovo
+          e potrai rifiutarli.
+        </p>
+
+        <h2>I tuoi diritti e i contatti</h2>
+        <p>
+          Puoi chiedere in ogni momento informazioni, accesso, rettifica o cancellazione dei tuoi dati, e hai il diritto
+          di presentare reclamo al Garante per la protezione dei dati personali. Per qualsiasi domanda scrivi a
+          Carlo Alberto Degli Atti su <a href="https://www.linkedin.com/in/lordkada/" rel="noopener">LinkedIn</a>.
+        </p>
+        <p>Questa informativa è disponibile anche <a href="../en/privacy/" hreflang="en">in inglese</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap mono">
+      <span>© <span id="year">2026</span> Carlo Alberto Degli Atti</span>
+      <a href="../">Alterego</a>
+      <a href="https://lordkada.it/">lordkada.it</a>
+    </div>
+  </footer>
+
+  <script src="../assets/alterego.js" defer></script>
+</body>
+</html>

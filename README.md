@@ -8,6 +8,13 @@ Personal single-page site for Carlo Alberto Degli Atti, served by GitHub Pages o
   - `index.html` — Italian, the default at `/`.
   - `en/index.html` — English, at `/en/`.
   - `assets/` — CSS, JS, images and the CV PDFs shared by both pages, always referenced as `/assets/…`.
+  - `alterego/` — the Alterego section at `/alterego/` (Italian) and `/alterego/en/` (English),
+    each with a `privacy/` page. It is self-contained so it can move to its own domain as is:
+    links and assets inside it are relative, its CSS and JS live in `alterego/assets/` (the CSS
+    is a copy of `/assets/style.css` plus its own rules), and it links the main site only by
+    absolute `https://lordkada.it/` URLs. On a move, update the canonical, `hreflang` and
+    `og:` URLs in its four pages. `alterego/assets/logo.svg` is the logo; the PNGs next to it
+    are renders of it (120 px for the Google OAuth consent screen, 512 px for previews).
   - `llms.txt` — a Markdown summary of the profile for LLMs and AI crawlers.
 - `cv/` — the CV sources (`cv-it.html`, `cv-en.html`, `cv.css`). Not deployed.
 - `scripts/build-cv.sh` — renders `cv/` to `site/assets/carlo-alberto-degli-atti-cv{,-en}.pdf`.
