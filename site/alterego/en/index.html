@@ -220,31 +220,37 @@
       <div class="wrap">
         <h2><span class="mono num">04</span> Architecture</h2>
         <p class="section-lead">How the data flows, in broad strokes. Everything runs on a computer you control.</p>
-        <figure class="arch" role="img" aria-label="Diagram: your services reach the connectors on your computer, then the memory and the proposals, which come to you for approval; actions go back to the services only after your approval. The language models get only the context they need.">
+        <figure class="arch" role="img" aria-label="Diagram: Alterego reads your services through the connectors on your computer, keeps their context in memory and makes you proposals; after your approval it acts on the same services through the same connectors. The language models get only the context they need.">
           <div class="arch-flow" aria-hidden="true">
-            <div class="arch-node ext"><strong>Your services</strong><span>email, calendar, messages</span></div>
-            <span class="arch-arrow" aria-hidden="true"></span>
+            <div class="arch-node ext"><strong>Your services</strong><span>email, calendar, messages, work</span></div>
+            <div class="arch-pair p1">
+              <span class="arch-go"><span class="arch-lbl mono">reads</span><span class="arch-arrow"></span></span>
+              <span class="arch-go back"><span class="arch-arrow rev"></span><span class="arch-lbl mono">acts</span></span>
+            </div>
             <div class="arch-home">
               <p class="arch-label mono">Your computer</p>
               <div class="arch-inner">
-                <div class="arch-node"><strong>Connectors</strong><span>read</span></div>
-                <span class="arch-arrow" aria-hidden="true"></span>
+                <div class="arch-node conn"><strong>Connectors</strong><span>read and act</span></div>
+                <span class="arch-arrow"></span>
                 <div class="arch-node"><strong>Memory</strong><span>notes, archive, index</span></div>
-                <span class="arch-arrow" aria-hidden="true"></span>
+                <span class="arch-arrow"></span>
                 <div class="arch-node"><strong>Proposals</strong><span>replies, events, reminders</span></div>
+                <p class="arch-loop mono">approved actions, through the connectors</p>
               </div>
             </div>
+            <div class="arch-pair p2">
+              <span class="arch-go"><span class="arch-lbl mono">proposes</span><span class="arch-arrow"></span></span>
+              <span class="arch-go back"><span class="arch-arrow rev"></span><span class="arch-lbl mono">✅ approve</span></span>
+            </div>
+            <div class="arch-node you"><strong>You</strong><span>✅ on Telegram or Slack</span></div>
             <div class="arch-models">
               <p class="arch-slice mono">only the context needed</p>
               <div class="arch-node models"><strong>Language models</strong><span>one per task, chosen by you, local ones included</span></div>
             </div>
-            <span class="arch-arrow" aria-hidden="true"></span>
-            <div class="arch-node you"><strong>You</strong><span>✅ on Telegram or Slack</span></div>
-            <p class="arch-back mono">Actions towards your services, only after your approval</p>
           </div>
         </figure>
         <ul class="arch-points">
-          <li><strong>Everything starts from your home.</strong> Alterego goes out to read the services you connect; nobody on the internet can connect to it.</li>
+          <li><strong>Everything starts from your home.</strong> Alterego reads the services you connect and, after your approval, acts on those same services; nobody on the internet can connect to it.</li>
           <li><strong>Models propose, code decides.</strong> No model writes straight into your notes or sends messages: proposals go through fixed rules and, when needed, your approval.</li>
           <li><strong>Models get only what they need.</strong> Different tasks use different models, and each gets only the slice of context it needs, never the whole memory. With local models nothing leaves.</li>
           <li><strong>Readable memory, with its history.</strong> Notes are text files on your computer that you can read and correct; every change stays in the history. Voice transcription and the search index run locally.</li>
@@ -311,15 +317,15 @@
             <a class="more" href="privacy/#telegram">Privacy →</a>
           </article>
           <article class="card">
-            <p class="tag mono">read-only</p>
+            <p class="tag mono">reads · writing soon</p>
             <h3>Jira and Confluence</h3>
-            <p>Searches and reads issues and pages when a question needs them, changing nothing.</p>
+            <p>Today it searches and reads issues and pages when a question needs them. Soon it will write too, always after your approval.</p>
             <a class="more" href="privacy/#atlassian">Privacy →</a>
           </article>
           <article class="card">
-            <p class="tag mono">read-only</p>
+            <p class="tag mono">reads · writing soon</p>
             <h3>Fellow</h3>
-            <p>Searches and reads meeting notes, recaps and action items.</p>
+            <p>Today it searches and reads meeting notes, recaps and action items. Soon it will write too, always after your approval.</p>
             <a class="more" href="privacy/#fellow">Privacy →</a>
           </article>
           <article class="card">

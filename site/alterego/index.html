@@ -220,31 +220,37 @@
       <div class="wrap">
         <h2><span class="mono num">04</span> Architettura</h2>
         <p class="section-lead">Come passano i dati, a grandi linee. Tutto gira su un computer che controlli tu.</p>
-        <figure class="arch" role="img" aria-label="Schema: i tuoi servizi arrivano ai connettori sul tuo computer, poi alla memoria e alle proposte, che ti arrivano per l’ok; le azioni tornano ai servizi solo dopo il tuo ok. Ai modelli linguistici va solo il contesto che serve.">
+        <figure class="arch" role="img" aria-label="Schema: Alterego legge i tuoi servizi attraverso i connettori sul tuo computer, ne tiene il contesto nella memoria e ti fa delle proposte; dopo il tuo ok agisce sugli stessi servizi attraverso gli stessi connettori. Ai modelli linguistici va solo il contesto che serve.">
           <div class="arch-flow" aria-hidden="true">
-            <div class="arch-node ext"><strong>I tuoi servizi</strong><span>posta, calendario, messaggi</span></div>
-            <span class="arch-arrow" aria-hidden="true"></span>
+            <div class="arch-node ext"><strong>I tuoi servizi</strong><span>posta, calendario, messaggi, lavoro</span></div>
+            <div class="arch-pair p1">
+              <span class="arch-go"><span class="arch-lbl mono">legge</span><span class="arch-arrow"></span></span>
+              <span class="arch-go back"><span class="arch-arrow rev"></span><span class="arch-lbl mono">agisce</span></span>
+            </div>
             <div class="arch-home">
               <p class="arch-label mono">Il tuo computer</p>
               <div class="arch-inner">
-                <div class="arch-node"><strong>Connettori</strong><span>leggono</span></div>
-                <span class="arch-arrow" aria-hidden="true"></span>
+                <div class="arch-node conn"><strong>Connettori</strong><span>leggono e agiscono</span></div>
+                <span class="arch-arrow"></span>
                 <div class="arch-node"><strong>Memoria</strong><span>note, archivio, indice</span></div>
-                <span class="arch-arrow" aria-hidden="true"></span>
+                <span class="arch-arrow"></span>
                 <div class="arch-node"><strong>Proposte</strong><span>risposte, eventi, promemoria</span></div>
+                <p class="arch-loop mono">azioni approvate, attraverso i connettori</p>
               </div>
             </div>
+            <div class="arch-pair p2">
+              <span class="arch-go"><span class="arch-lbl mono">propone</span><span class="arch-arrow"></span></span>
+              <span class="arch-go back"><span class="arch-arrow rev"></span><span class="arch-lbl mono">✅ ok</span></span>
+            </div>
+            <div class="arch-node you"><strong>Tu</strong><span>✅ su Telegram o Slack</span></div>
             <div class="arch-models">
               <p class="arch-slice mono">solo il contesto che serve</p>
               <div class="arch-node models"><strong>Modelli linguistici</strong><span>uno per compito, scelti da te, anche in locale</span></div>
             </div>
-            <span class="arch-arrow" aria-hidden="true"></span>
-            <div class="arch-node you"><strong>Tu</strong><span>✅ su Telegram o Slack</span></div>
-            <p class="arch-back mono">Azioni verso i tuoi servizi, solo dopo il tuo ok</p>
           </div>
         </figure>
         <ul class="arch-points">
-          <li><strong>Tutto parte da casa tua.</strong> Alterego va a leggere i servizi che colleghi; da internet nessuno può collegarsi a lui.</li>
+          <li><strong>Tutto parte da casa tua.</strong> Alterego legge i servizi che colleghi e, dopo il tuo ok, agisce su quegli stessi servizi; da internet nessuno può collegarsi a lui.</li>
           <li><strong>I modelli propongono, il codice decide.</strong> Nessun modello scrive direttamente nelle tue note o invia messaggi: le proposte passano da regole fisse e, quando serve, dal tuo ok.</li>
           <li><strong>Ai modelli solo il necessario.</strong> Compiti diversi usano modelli diversi, e ognuno riceve solo il pezzo di contesto che gli serve, mai tutta la memoria. Con modelli locali non esce nulla.</li>
           <li><strong>Memoria leggibile, con la sua storia.</strong> Le note sono file di testo sul tuo computer, che puoi leggere e correggere; ogni modifica resta nella cronologia. Trascrizione dei vocali e indice per le ricerche girano in locale.</li>
@@ -311,15 +317,15 @@
             <a class="more" href="privacy/#telegram">Privacy →</a>
           </article>
           <article class="card">
-            <p class="tag mono">sola lettura</p>
+            <p class="tag mono">legge · scrittura in arrivo</p>
             <h3>Jira e Confluence</h3>
-            <p>Cerca e legge ticket e pagine quando una domanda ne ha bisogno, senza modificare nulla.</p>
+            <p>Oggi cerca e legge ticket e pagine quando una domanda ne ha bisogno. Presto potrà anche scrivere, sempre dopo il tuo ok.</p>
             <a class="more" href="privacy/#atlassian">Privacy →</a>
           </article>
           <article class="card">
-            <p class="tag mono">sola lettura</p>
+            <p class="tag mono">legge · scrittura in arrivo</p>
             <h3>Fellow</h3>
-            <p>Cerca e legge note delle riunioni, riepiloghi e azioni da fare.</p>
+            <p>Oggi cerca e legge note delle riunioni, riepiloghi e azioni da fare. Presto potrà anche scrivere, sempre dopo il tuo ok.</p>
             <a class="more" href="privacy/#fellow">Privacy →</a>
           </article>
           <article class="card">
