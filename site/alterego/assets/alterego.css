@@ -309,3 +309,32 @@ h2 .num { color: var(--accent); font-size: 14px; vertical-align: middle; margin-
   .arch-back::before { content: "↑ "; }
   .arch-points { grid-template-columns: 1fr; }
 }
+
+/* Why Alterego: a comparison table, one card per criterion on narrow screens */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.why-note { margin: 0 0 16px; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+.why-wrap { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); overflow: hidden; }
+.why { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.45; }
+.why th, .why td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.why tbody tr:last-child > * { border-bottom: 0; }
+.why thead th { font-size: 13px; font-weight: 600; color: var(--text); background: var(--bg-alt); }
+.why thead td { background: var(--bg-alt); }
+.why tbody th { font-weight: 600; color: var(--text); width: 17%; }
+.why td { color: var(--muted); }
+.why .us { color: var(--text); font-weight: 600; background: color-mix(in srgb, var(--accent-2) 9%, transparent); }
+.why thead .us { color: var(--accent-2); background: color-mix(in srgb, var(--accent-2) 14%, var(--bg-alt)); }
+@media (max-width: 760px) {
+  .why-wrap { background: transparent; border: 0; box-shadow: none; border-radius: 0; }
+  .why thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .why, .why tbody, .why tr, .why th, .why td { display: block; width: auto; }
+  .why tr { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; margin: 0 0 12px; overflow: hidden; box-shadow: var(--shadow); }
+  .why tbody th { background: var(--bg-alt); width: auto; }
+  .why td { display: grid; grid-template-columns: 42% 1fr; gap: 10px; padding: 8px 14px; }
+  .why td::before { content: attr(data-label); color: var(--muted); font-weight: 400; font-size: 13px; }
+  .why tbody tr:last-child > * { border-bottom: 1px solid var(--line); }
+  .why tr > :last-child { border-bottom: 0 !important; }
+}
+
+/* The section menu is long: below this width the hero buttons take its place */
+.nav nav a { white-space: nowrap; }
+@media (max-width: 1100px) { .nav nav.long { display: none; } .nav nav.long + .lang { margin-left: auto; } }
