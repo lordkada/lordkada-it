@@ -28,6 +28,7 @@
       <nav aria-label="Main">
         <a href="#what">What it does</a>
         <a href="#features">Features</a>
+        <a href="#architecture">Architecture</a>
         <a href="#principles">Principles</a>
         <a href="#connectors">Connectors</a>
         <a href="#status">Status</a>
@@ -54,11 +55,14 @@
             Alterego is a personal assistant that follows your email and messages, keeps their context
             in your <strong>knowledge base</strong> and suggests how to act: a reply, a calendar event,
             a reminder. <strong>It does nothing without your explicit approval.</strong> It runs on a computer in your home,
-            the model behind it can be swapped, and no third-party app sees all your conversations.
+            the models behind it can be swapped, and no third-party app sees all your conversations.
           </p>
           <div class="cta">
             <a class="btn primary" href="#what">What it does</a>
-            <a class="btn" href="privacy/">Privacy policy</a>
+            <a class="btn" href="#features">Features</a>
+            <a class="btn" href="#architecture">Architecture</a>
+            <a class="btn" href="#connectors">Connectors</a>
+            <a class="btn" href="privacy/">Privacy</a>
           </div>
         </div>
         <figure class="hero-logo">
@@ -139,9 +143,45 @@
       </div>
     </section>
 
-    <section id="principles" class="section alt">
+    <section id="architecture" class="section alt">
       <div class="wrap">
-        <h2><span class="mono num">03</span> Principles</h2>
+        <h2><span class="mono num">03</span> Architecture</h2>
+        <p class="section-lead">How the data flows, in broad strokes. Everything runs on a computer you control.</p>
+        <figure class="arch" role="img" aria-label="Diagram: your services reach the connectors on your computer, then the memory and the proposals, which come to you for approval; actions go back to the services only after your approval. The language models get only the context they need.">
+          <div class="arch-flow" aria-hidden="true">
+            <div class="arch-node ext"><strong>Your services</strong><span>email, calendar, messages</span></div>
+            <span class="arch-arrow" aria-hidden="true"></span>
+            <div class="arch-home">
+              <p class="arch-label mono">Your computer</p>
+              <div class="arch-inner">
+                <div class="arch-node"><strong>Connectors</strong><span>read</span></div>
+                <span class="arch-arrow" aria-hidden="true"></span>
+                <div class="arch-node"><strong>Memory</strong><span>notes, archive, index</span></div>
+                <span class="arch-arrow" aria-hidden="true"></span>
+                <div class="arch-node"><strong>Proposals</strong><span>replies, events, reminders</span></div>
+              </div>
+            </div>
+            <div class="arch-models">
+              <p class="arch-slice mono">only the context needed</p>
+              <div class="arch-node models"><strong>Language models</strong><span>one per task, chosen by you, local ones included</span></div>
+            </div>
+            <span class="arch-arrow" aria-hidden="true"></span>
+            <div class="arch-node you"><strong>You</strong><span>✅ on Telegram or Slack</span></div>
+            <p class="arch-back mono">Actions towards your services, only after your approval</p>
+          </div>
+        </figure>
+        <ul class="arch-points">
+          <li><strong>Everything starts from your home.</strong> Alterego goes out to read the services you connect; nobody on the internet can connect to it.</li>
+          <li><strong>Models propose, code decides.</strong> No model writes straight into your notes or sends messages: proposals go through fixed rules and, when needed, your approval.</li>
+          <li><strong>Models get only what they need.</strong> Different tasks use different models, and each gets only the slice of context it needs, never the whole memory. With local models nothing leaves.</li>
+          <li><strong>Readable memory, with its history.</strong> Notes are text files on your computer that you can read and correct; every change stays in the history. Voice transcription and the search index run locally.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="principles" class="section">
+      <div class="wrap">
+        <h2><span class="mono num">04</span> Principles</h2>
         <div class="cards">
           <article class="card">
             <p class="tag mono">01</p>
@@ -155,16 +195,16 @@
           </article>
           <article class="card">
             <p class="tag mono">03</p>
-            <h3>The model can be swapped</h3>
-            <p>The language model is a component, not the landlord: you choose which one to use, local ones included.</p>
+            <h3>The models can be swapped</h3>
+            <p>Language models are components, not the landlord: you choose which ones to use, local ones included.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="connectors" class="section">
+    <section id="connectors" class="section alt">
       <div class="wrap">
-        <h2><span class="mono num">04</span> Connectors</h2>
+        <h2><span class="mono num">05</span> Connectors</h2>
         <p class="section-lead">Alterego connects only to the services you choose, each optional and off until you configure it. It works from the computer it is installed on: the data is not sent to its developer, is not sold and is not used to train models. For each service, the privacy policy says what it reads, what it writes, with which permissions and how to revoke access.</p>
         <div class="cards connectors">
           <article class="card" id="google">
@@ -219,9 +259,9 @@
       </div>
     </section>
 
-    <section id="status" class="section alt">
+    <section id="status" class="section">
       <div class="wrap two-col">
-        <h2><span class="mono num">05</span> Status</h2>
+        <h2><span class="mono num">06</span> Status</h2>
         <div>
           <p class="note">
             <strong>Alterego is in development</strong> and today I use it for myself. It is not yet available

@@ -28,6 +28,7 @@
       <nav aria-label="Principale">
         <a href="#what">Cosa fa</a>
         <a href="#features">Funzionalità</a>
+        <a href="#architecture">Architettura</a>
         <a href="#principles">Principi</a>
         <a href="#connectors">Connettori</a>
         <a href="#status">Stato</a>
@@ -54,11 +55,14 @@
             Alterego è un assistente personale che segue la tua posta e i tuoi messaggi, ne conserva il contesto
             nella tua <strong>base di conoscenza</strong> e ti propone come agire: una risposta, un evento in calendario,
             un promemoria. <strong>Non fa nulla senza un tuo ok esplicito.</strong> Gira su un computer di casa tua,
-            il modello che lo muove si può sostituire e nessuna app di terzi vede tutte le tue conversazioni.
+            i modelli che lo muovono si possono sostituire e nessuna app di terzi vede tutte le tue conversazioni.
           </p>
           <div class="cta">
             <a class="btn primary" href="#what">Cosa fa</a>
-            <a class="btn" href="privacy/">Informativa privacy</a>
+            <a class="btn" href="#features">Funzionalità</a>
+            <a class="btn" href="#architecture">Architettura</a>
+            <a class="btn" href="#connectors">Connettori</a>
+            <a class="btn" href="privacy/">Privacy</a>
           </div>
         </div>
         <figure class="hero-logo">
@@ -139,9 +143,45 @@
       </div>
     </section>
 
-    <section id="principles" class="section alt">
+    <section id="architecture" class="section alt">
       <div class="wrap">
-        <h2><span class="mono num">03</span> Principi</h2>
+        <h2><span class="mono num">03</span> Architettura</h2>
+        <p class="section-lead">Come passano i dati, a grandi linee. Tutto gira su un computer che controlli tu.</p>
+        <figure class="arch" role="img" aria-label="Schema: i tuoi servizi arrivano ai connettori sul tuo computer, poi alla memoria e alle proposte, che ti arrivano per l’ok; le azioni tornano ai servizi solo dopo il tuo ok. Ai modelli linguistici va solo il contesto che serve.">
+          <div class="arch-flow" aria-hidden="true">
+            <div class="arch-node ext"><strong>I tuoi servizi</strong><span>posta, calendario, messaggi</span></div>
+            <span class="arch-arrow" aria-hidden="true"></span>
+            <div class="arch-home">
+              <p class="arch-label mono">Il tuo computer</p>
+              <div class="arch-inner">
+                <div class="arch-node"><strong>Connettori</strong><span>leggono</span></div>
+                <span class="arch-arrow" aria-hidden="true"></span>
+                <div class="arch-node"><strong>Memoria</strong><span>note, archivio, indice</span></div>
+                <span class="arch-arrow" aria-hidden="true"></span>
+                <div class="arch-node"><strong>Proposte</strong><span>risposte, eventi, promemoria</span></div>
+              </div>
+            </div>
+            <div class="arch-models">
+              <p class="arch-slice mono">solo il contesto che serve</p>
+              <div class="arch-node models"><strong>Modelli linguistici</strong><span>uno per compito, scelti da te, anche in locale</span></div>
+            </div>
+            <span class="arch-arrow" aria-hidden="true"></span>
+            <div class="arch-node you"><strong>Tu</strong><span>✅ su Telegram o Slack</span></div>
+            <p class="arch-back mono">Azioni verso i tuoi servizi, solo dopo il tuo ok</p>
+          </div>
+        </figure>
+        <ul class="arch-points">
+          <li><strong>Tutto parte da casa tua.</strong> Alterego va a leggere i servizi che colleghi; da internet nessuno può collegarsi a lui.</li>
+          <li><strong>I modelli propongono, il codice decide.</strong> Nessun modello scrive direttamente nelle tue note o invia messaggi: le proposte passano da regole fisse e, quando serve, dal tuo ok.</li>
+          <li><strong>Ai modelli solo il necessario.</strong> Compiti diversi usano modelli diversi, e ognuno riceve solo il pezzo di contesto che gli serve, mai tutta la memoria. Con modelli locali non esce nulla.</li>
+          <li><strong>Memoria leggibile, con la sua storia.</strong> Le note sono file di testo sul tuo computer, che puoi leggere e correggere; ogni modifica resta nella cronologia. Trascrizione dei vocali e indice per le ricerche girano in locale.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="principles" class="section">
+      <div class="wrap">
+        <h2><span class="mono num">04</span> Principi</h2>
         <div class="cards">
           <article class="card">
             <p class="tag mono">01</p>
@@ -155,16 +195,16 @@
           </article>
           <article class="card">
             <p class="tag mono">03</p>
-            <h3>Il modello si sostituisce</h3>
-            <p>Il modello linguistico è un componente, non il padrone di casa: scegli tu quale usare, anche in locale.</p>
+            <h3>I modelli si sostituiscono</h3>
+            <p>I modelli linguistici sono componenti, non i padroni di casa: scegli tu quali usare, anche in locale.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="connectors" class="section">
+    <section id="connectors" class="section alt">
       <div class="wrap">
-        <h2><span class="mono num">04</span> Connettori</h2>
+        <h2><span class="mono num">05</span> Connettori</h2>
         <p class="section-lead">Alterego si collega solo ai servizi che scegli tu, ognuno facoltativo e spento finché non lo configuri. Lavora dal computer su cui è installato: i dati non vengono inviati a chi lo sviluppa, non sono venduti e non servono ad addestrare modelli. Per ogni servizio, l’informativa dice cosa legge, cosa scrive, con quali permessi e come revocare l’accesso.</p>
         <div class="cards connectors">
           <article class="card" id="google">
@@ -219,9 +259,9 @@
       </div>
     </section>
 
-    <section id="status" class="section alt">
+    <section id="status" class="section">
       <div class="wrap two-col">
-        <h2><span class="mono num">05</span> Stato</h2>
+        <h2><span class="mono num">06</span> Stato</h2>
         <div>
           <p class="note">
             <strong>Alterego è in sviluppo</strong> e oggi lo uso per me. Non è ancora disponibile al pubblico
