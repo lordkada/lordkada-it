@@ -25,9 +25,11 @@
   <header class="nav">
     <div class="wrap nav-inner">
       <a class="brand" href="./" aria-label="Alterego, inizio"><img class="brand-logo" src="assets/logo.svg" alt="" width="30" height="30"><span class="brand-text">alterego</span></a>
-      <nav aria-label="Principale">
+      <nav class="long" aria-label="Principale">
         <a href="#what">Cosa fa</a>
+        <a href="#why">Perché</a>
         <a href="#features">Funzionalità</a>
+        <a href="#architecture">Architettura</a>
         <a href="#principles">Principi</a>
         <a href="#connectors">Connettori</a>
         <a href="#status">Stato</a>
@@ -54,11 +56,14 @@
             Alterego è un assistente personale che segue la tua posta e i tuoi messaggi, ne conserva il contesto
             nella tua <strong>base di conoscenza</strong> e ti propone come agire: una risposta, un evento in calendario,
             un promemoria. <strong>Non fa nulla senza un tuo ok esplicito.</strong> Gira su un computer di casa tua,
-            il modello che lo muove si può sostituire e nessuna app di terzi vede tutte le tue conversazioni.
+            i modelli che lo muovono si possono sostituire e nessuna app di terzi vede tutte le tue conversazioni.
           </p>
           <div class="cta">
             <a class="btn primary" href="#what">Cosa fa</a>
-            <a class="btn" href="privacy/">Informativa privacy</a>
+            <a class="btn" href="#why">Perché Alterego</a>
+            <a class="btn" href="#features">Funzionalità</a>
+            <a class="btn" href="#architecture">Architettura</a>
+            <a class="btn" href="privacy/">Privacy</a>
           </div>
         </div>
         <figure class="hero-logo">
@@ -90,9 +95,81 @@
       </div>
     </section>
 
-    <section id="features" class="section">
+    <section id="why" class="section">
       <div class="wrap">
-        <h2><span class="mono num">02</span> Funzionalità</h2>
+        <h2><span class="mono num">02</span> Perché Alterego</h2>
+        <p class="section-lead">Conosce le tue conversazioni come un assistente che lavora per te, ma resta a casa tua e chiede prima di agire.</p>
+        <p class="why-note mono">Un confronto per categorie, nel caso tipico.</p>
+        <div class="why-wrap">
+          <table class="why">
+            <thead>
+              <tr>
+                <td><span class="sr-only">Criterio</span></td>
+                <th scope="col">Chatbot generici</th>
+                <th scope="col">Assistenti in cloud</th>
+                <th scope="col">Bot e automazioni</th>
+                <th scope="col" class="us">Alterego</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Dove stanno i dati</th>
+                <td data-label="Chatbot generici">dal fornitore</td>
+                <td data-label="Assistenti in cloud">dal fornitore</td>
+                <td data-label="Bot e automazioni">dipende dal servizio</td>
+                <td data-label="Alterego" class="us">sul tuo computer</td>
+              </tr>
+              <tr>
+                <th scope="row">Cosa sa di te</th>
+                <td data-label="Chatbot generici">quello che gli scrivi</td>
+                <td data-label="Assistenti in cloud">i servizi dello stesso fornitore</td>
+                <td data-label="Bot e automazioni">un canale per regola</td>
+                <td data-label="Alterego" class="us">posta, chat e calendario insieme</td>
+              </tr>
+              <tr>
+                <th scope="row">Memoria</th>
+                <td data-label="Chatbot generici">nascosta o limitata alla chat</td>
+                <td data-label="Assistenti in cloud">gestita dal servizio</td>
+                <td data-label="Bot e automazioni">nessuna</td>
+                <td data-label="Alterego" class="us">note di testo che leggi e correggi</td>
+              </tr>
+              <tr>
+                <th scope="row">Prima di agire</th>
+                <td data-label="Chatbot generici">non agisce</td>
+                <td data-label="Assistenti in cloud">varia</td>
+                <td data-label="Bot e automazioni">agisce da solo, secondo la regola</td>
+                <td data-label="Alterego" class="us">anteprima e tuo ok</td>
+              </tr>
+              <tr>
+                <th scope="row">Modelli</th>
+                <td data-label="Chatbot generici">quelli del fornitore</td>
+                <td data-label="Assistenti in cloud">quelli del fornitore</td>
+                <td data-label="Bot e automazioni">nessuno</td>
+                <td data-label="Alterego" class="us">più modelli, scelti da te, anche locali</td>
+              </tr>
+              <tr>
+                <th scope="row">Nel tempo</th>
+                <td data-label="Chatbot generici">risponde quando chiedi</td>
+                <td data-label="Assistenti in cloud">promemoria e routine</td>
+                <td data-label="Bot e automazioni">regole fisse</td>
+                <td data-label="Alterego" class="us">agenti che seguono un obiettivo</td>
+              </tr>
+              <tr>
+                <th scope="row">Per iniziare</th>
+                <td data-label="Chatbot generici">subito</td>
+                <td data-label="Assistenti in cloud">subito</td>
+                <td data-label="Bot e automazioni">una configurazione</td>
+                <td data-label="Alterego" class="us">va installato su un tuo computer</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section alt">
+      <div class="wrap">
+        <h2><span class="mono num">03</span> Funzionalità</h2>
         <p class="section-lead">Quello che Alterego fa oggi, nella versione che uso io.</p>
         <div class="cards features">
           <article class="card">
@@ -139,9 +216,45 @@
       </div>
     </section>
 
+    <section id="architecture" class="section">
+      <div class="wrap">
+        <h2><span class="mono num">04</span> Architettura</h2>
+        <p class="section-lead">Come passano i dati, a grandi linee. Tutto gira su un computer che controlli tu.</p>
+        <figure class="arch" role="img" aria-label="Schema: i tuoi servizi arrivano ai connettori sul tuo computer, poi alla memoria e alle proposte, che ti arrivano per l’ok; le azioni tornano ai servizi solo dopo il tuo ok. Ai modelli linguistici va solo il contesto che serve.">
+          <div class="arch-flow" aria-hidden="true">
+            <div class="arch-node ext"><strong>I tuoi servizi</strong><span>posta, calendario, messaggi</span></div>
+            <span class="arch-arrow" aria-hidden="true"></span>
+            <div class="arch-home">
+              <p class="arch-label mono">Il tuo computer</p>
+              <div class="arch-inner">
+                <div class="arch-node"><strong>Connettori</strong><span>leggono</span></div>
+                <span class="arch-arrow" aria-hidden="true"></span>
+                <div class="arch-node"><strong>Memoria</strong><span>note, archivio, indice</span></div>
+                <span class="arch-arrow" aria-hidden="true"></span>
+                <div class="arch-node"><strong>Proposte</strong><span>risposte, eventi, promemoria</span></div>
+              </div>
+            </div>
+            <div class="arch-models">
+              <p class="arch-slice mono">solo il contesto che serve</p>
+              <div class="arch-node models"><strong>Modelli linguistici</strong><span>uno per compito, scelti da te, anche in locale</span></div>
+            </div>
+            <span class="arch-arrow" aria-hidden="true"></span>
+            <div class="arch-node you"><strong>Tu</strong><span>✅ su Telegram o Slack</span></div>
+            <p class="arch-back mono">Azioni verso i tuoi servizi, solo dopo il tuo ok</p>
+          </div>
+        </figure>
+        <ul class="arch-points">
+          <li><strong>Tutto parte da casa tua.</strong> Alterego va a leggere i servizi che colleghi; da internet nessuno può collegarsi a lui.</li>
+          <li><strong>I modelli propongono, il codice decide.</strong> Nessun modello scrive direttamente nelle tue note o invia messaggi: le proposte passano da regole fisse e, quando serve, dal tuo ok.</li>
+          <li><strong>Ai modelli solo il necessario.</strong> Compiti diversi usano modelli diversi, e ognuno riceve solo il pezzo di contesto che gli serve, mai tutta la memoria. Con modelli locali non esce nulla.</li>
+          <li><strong>Memoria leggibile, con la sua storia.</strong> Le note sono file di testo sul tuo computer, che puoi leggere e correggere; ogni modifica resta nella cronologia. Trascrizione dei vocali e indice per le ricerche girano in locale.</li>
+        </ul>
+      </div>
+    </section>
+
     <section id="principles" class="section alt">
       <div class="wrap">
-        <h2><span class="mono num">03</span> Principi</h2>
+        <h2><span class="mono num">05</span> Principi</h2>
         <div class="cards">
           <article class="card">
             <p class="tag mono">01</p>
@@ -155,8 +268,8 @@
           </article>
           <article class="card">
             <p class="tag mono">03</p>
-            <h3>Il modello si sostituisce</h3>
-            <p>Il modello linguistico è un componente, non il padrone di casa: scegli tu quale usare, anche in locale.</p>
+            <h3>I modelli si sostituiscono</h3>
+            <p>I modelli linguistici sono componenti, non i padroni di casa: scegli tu quali usare, anche in locale.</p>
           </article>
         </div>
       </div>
@@ -164,7 +277,7 @@
 
     <section id="connectors" class="section">
       <div class="wrap">
-        <h2><span class="mono num">04</span> Connettori</h2>
+        <h2><span class="mono num">06</span> Connettori</h2>
         <p class="section-lead">Alterego si collega solo ai servizi che scegli tu, ognuno facoltativo e spento finché non lo configuri. Lavora dal computer su cui è installato: i dati non vengono inviati a chi lo sviluppa, non sono venduti e non servono ad addestrare modelli. Per ogni servizio, l’informativa dice cosa legge, cosa scrive, con quali permessi e come revocare l’accesso.</p>
         <div class="cards connectors">
           <article class="card" id="google">
@@ -221,7 +334,7 @@
 
     <section id="status" class="section alt">
       <div class="wrap two-col">
-        <h2><span class="mono num">05</span> Stato</h2>
+        <h2><span class="mono num">07</span> Stato</h2>
         <div>
           <p class="note">
             <strong>Alterego è in sviluppo</strong> e oggi lo uso per me. Non è ancora disponibile al pubblico
