@@ -6,7 +6,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Privacy policy — Alterego</title>
-  <meta name="description" content="How Alterego handles your data, including Gmail, Google Calendar and Google Tasks data: what it reads, why, where it stays and how to revoke access.">
+  <meta name="description" content="How Alterego handles your data, service by service (Google, email, WhatsApp, Slack, Telegram, Jira, Confluence, Fellow, web): what it reads, why, where it stays and how to revoke access.">
   <link rel="canonical" href="https://lordkada.it/alterego/en/privacy/">
   <link rel="alternate" hreflang="it" href="https://lordkada.it/alterego/privacy/">
   <link rel="alternate" hreflang="en" href="https://lordkada.it/alterego/en/privacy/">
@@ -48,45 +48,34 @@
         <h2>In short</h2>
         <ul>
           <li>Alterego runs on a computer you choose, not on a service run by its developer.</li>
-          <li>The data it reads, Google data included, stays on that computer: Alterego’s developer does not receive, see or store it.</li>
+          <li>You decide which services to connect. The data it reads from each of them stays on that computer: Alterego’s developer does not receive, see or store it.</li>
           <li>We do not sell it, do not use it for advertising and do not use it to train artificial intelligence models.</li>
-          <li>You can revoke access to your Google account at any time.</li>
+          <li>It writes or acts on your behalf only after your approval or within the rules you enabled.</li>
+          <li>You can revoke access to each service at any time: how to do it is in <a href="#services">each one’s section below</a>.</li>
         </ul>
 
         <h2>Who is responsible</h2>
         <p>
           Alterego is developed by <strong>Carlo Alberto Degli Atti</strong>, Milan, Italy
-          (“we”). This policy covers the Alterego application and its access to your Google account data.
-          For any privacy question you can reach us at the contacts at the bottom of this page.
+          (“we”). This policy covers the Alterego application and its access to the services you choose to
+          connect, such as Google, WhatsApp or Slack. For any privacy question you can reach us at the contacts
+          at the bottom of this page.
         </p>
         <p>
           Since Alterego runs on a computer you control, you decide which accounts to connect and where to keep
           the data: the data processed on your computer stays under your control.
-        </p>
-
-        <h2>Which Google data it uses and why</h2>
-        <p>When you connect your Google account, Alterego asks only for these permissions:</p>
-        <table class="scopes">
-          <thead><tr><th>Permission</th><th>What it is for</th></tr></thead>
-          <tbody>
-            <tr><td><strong>Gmail, read-only</strong><br><code>gmail.readonly</code></td><td>Reading incoming email, dropping the noise (newsletters, promotions, automated notifications) and keeping the context of your conversations in your knowledge base, so it can suggest how to reply.</td></tr>
-            <tr><td><strong>Gmail, send</strong><br><code>gmail.send</code></td><td>Sending the emails you approve after seeing their preview, or the short automatic replies you yourself enabled for specific conversations; these are marked as such and reported to you.</td></tr>
-            <tr><td><strong>Google Calendar, events</strong><br><code>calendar.events</code></td><td>Reading your events to give you context and flag conflicts; creating, moving or deleting the events you ask for or approve.</td></tr>
-            <tr><td><strong>Google Tasks</strong><br><code>tasks</code></td><td>Creating and updating the reminders you ask for or approve.</td></tr>
-          </tbody>
-        </table>
-        <p>
-          Alterego does not read the emails already in your mailbox before you connected it, unless you ask for them:
-          a question about a past email, importing the history of a conversation, or an agent you set up to follow a search. It does not ask for any other Google account data, such as
-          contacts, Drive, photos or location, and does not use Google data for advertising, commercial profiling or any
-          purpose other than the features described here.
+          The messages you receive also contain data about the people you write with: Alterego processes it only
+          on your behalf, on your computer, for the features described here.
         </p>
 
         <h2>Where the data stays</h2>
         <p>
-          Emails, events, reminders and the notes Alterego derives from them are stored on the computer it is
-          installed on, in its database and in your knowledge base. The Google access token is stored on the same
-          computer, in a file readable only by the user running Alterego.
+          Messages, emails, events, reminders, documents and the notes Alterego derives from them are stored on the
+          computer it is installed on, in its database and in your knowledge base. The credentials of the connected
+          services (tokens, app passwords, keys) are stored on the same computer and never leave it, except to talk
+          to the service they belong to.
+          Voice message transcription and search across your notes also happen on that computer: the audio never
+          leaves the machine and is not kept.
           Alterego’s developer runs no servers that receive, process or store your data.
           The security of that computer (updates, access, backups) is up to whoever runs it.
         </p>
@@ -95,14 +84,16 @@
         <p>
           To understand messages and write its suggestions, Alterego sends the text it needs to the <strong>language
           model you choose</strong> in its configuration: it can run on your own computer or at a provider of your choice,
-          under that provider’s terms, and only to carry out that single request. The emails and invitations you approve
-          naturally reach their recipients. Beyond this, Google data is not shared with anyone, is not sold, is not used for
-          advertising and is not used to develop, improve or train generalized artificial intelligence models.
+          under that provider’s terms, and only to carry out that single request. The messages, emails and invitations
+          you approve naturally reach their recipients, through the service they are sent from. Each connected service
+          receives only what is needed to read or write your data there.
+          Beyond this, your data is not shared with anyone, is not sold, is not used for advertising and is not used
+          to develop, improve or train generalized artificial intelligence models.
           No person reads it, the developer included, except you or where the law requires it.
         </p>
 
         <h2>What reaches the developer</h2>
-        <p>No Google data. Only these may reach the developer:</p>
+        <p>No data from the connected services. Only these may reach the developer:</p>
         <ul>
           <li>a weekly operating summary, made only of counts and carrying an anonymous identifier, with no text, names,
             addresses or content: you can turn it off or choose to send it by hand;</li>
@@ -110,27 +101,164 @@
             phone numbers, names and message text are removed.</li>
         </ul>
 
-        <h2>Limited Use</h2>
-        <p>
-          Alterego’s use and transfer to any other app of information received from Google APIs will adhere to the
-          <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>,
-          including the Limited Use requirements.
-        </p>
-
         <h2>How long, and how to delete it</h2>
         <ul>
-          <li>The data stays on your computer until you delete it: you can remove notes from your knowledge base or Alterego’s whole data folder at any time.</li>
-          <li>You can revoke Alterego’s access to your Google account from
-            <a href="https://myaccount.google.com/permissions" rel="noopener">Google Account › Third-party apps with account access</a>.
-            From then on Alterego can no longer read or write your Google data; to delete the data already read too,
-            delete the token and the data from the computer it runs on.</li>
+          <li>Messages as they arrive are kept for 90 days after they have been processed (you can change this period), then deleted.</li>
+          <li>The notes Alterego derives from them stay in your knowledge base until you delete them: you can remove them at any time, or delete Alterego’s whole data folder.</li>
+          <li>Revoking access to a service stops Alterego from reading or writing there from then on; to delete the data already read too, delete the credentials and the data from the computer it runs on. How to revoke access to each service is explained in its section below.</li>
         </ul>
 
-        <h2>Security</h2>
+        <h2 id="services">The services you can connect</h2>
         <p>
-          Communication with Google is encrypted. Alterego asks only for the permissions listed above
-          and acts on your behalf only after your approval or within the rules you enabled.
+          Every service is optional and stays off until you configure it. Open the section of the one you are interested
+          in to see what it reads, what it writes, with which permissions and how to revoke access.
         </p>
+        <ul class="toc">
+          <li><a href="#google">Google: Gmail, Google Calendar and Google Tasks</a></li>
+          <li><a href="#email">Email and calendars with an app password</a></li>
+          <li><a href="#whatsapp">WhatsApp</a></li>
+          <li><a href="#slack">Slack</a></li>
+          <li><a href="#telegram">Telegram</a></li>
+          <li><a href="#atlassian">Jira and Confluence</a></li>
+          <li><a href="#fellow">Fellow</a></li>
+          <li><a href="#web">Web search</a></li>
+        </ul>
+
+        <details class="service" id="google" open>
+          <summary><h3>Google: Gmail, Google Calendar and Google Tasks</h3></summary>
+          <p>When you connect your Google account, Alterego asks only for these permissions:</p>
+          <table class="scopes">
+            <thead><tr><th>Permission</th><th>What it is for</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Gmail, read-only</strong><br><code>gmail.readonly</code></td><td>Reading incoming email, dropping the noise (newsletters, promotions, automated notifications) and keeping the context of your conversations in your knowledge base, so it can suggest how to reply.</td></tr>
+              <tr><td><strong>Gmail, send</strong><br><code>gmail.send</code></td><td>Sending the emails you approve after seeing their preview, or the short automatic replies you yourself enabled for specific conversations; these are marked as such and reported to you.</td></tr>
+              <tr><td><strong>Google Calendar, events</strong><br><code>calendar.events</code></td><td>Reading your events to give you context and flag conflicts; creating, moving or deleting the events you ask for or approve.</td></tr>
+              <tr><td><strong>Google Tasks</strong><br><code>tasks</code></td><td>Creating and updating the reminders you ask for or approve.</td></tr>
+            </tbody>
+          </table>
+          <p>
+            Alterego does not read the emails already in your mailbox before you connected it, unless you ask for them:
+            a question about a past email, importing the history of a conversation, or an agent you set up to follow a search.
+            Email attachments are not downloaded without your approval. It does not ask for any other Google account data,
+            such as contacts, Drive, photos or location, and does not use Google data for advertising, commercial profiling
+            or any purpose other than the features described here. The Google access token is stored in a file readable
+            only by the user running Alterego, and communication with Google is encrypted.
+          </p>
+          <p>
+            <strong>Limited Use.</strong> Alterego’s use and transfer to any other app of information received from Google
+            APIs will adhere to the
+            <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>,
+            including the Limited Use requirements. Google data is not transferred to third parties other than the language
+            model you choose, and only to carry out the features described here.
+          </p>
+          <p>
+            <strong>How to revoke access.</strong> From
+            <a href="https://myaccount.google.com/permissions" rel="noopener">Google Account › Third-party apps with account access</a>.
+            From then on Alterego can no longer read or write your Google data.
+          </p>
+        </details>
+
+        <details class="service" id="email">
+          <summary><h3>Email and calendars with an app password</h3></summary>
+          <p>
+            Instead of the Google connection, or for other email accounts, you can connect a mailbox with its address and
+            an <strong>app password</strong> created for this purpose. Alterego reads incoming mail and sends the emails you
+            approve through that account’s mail servers, over encrypted connections. With the same access it can read and
+            update the account’s calendar; with a private calendar address (in ICS format) it only reads it. The same rules
+            as for Google email apply: no reading of the emails already there unless you ask, no sending without your approval.
+          </p>
+          <p>
+            <strong>How to revoke access.</strong> Delete the app password from your email account’s security settings;
+            for a private calendar address, reset it from the calendar’s settings.
+          </p>
+        </details>
+
+        <details class="service" id="whatsapp">
+          <summary><h3>WhatsApp</h3></summary>
+          <p>
+            Alterego connects to your WhatsApp as a <strong>linked device</strong>, as WhatsApp Web does.
+            It reads private chats and only the groups you choose to follow; other groups are left out.
+            Voice messages are transcribed on your computer. Of a photo it reads only the caption: the image is kept only
+            in the chats followed by an agent you set up, and is deleted together with the messages; otherwise it is
+            dropped at once. It writes only to the contacts and groups you follow, after your approval or within the rules you enabled.
+          </p>
+          <p>
+            At the first link WhatsApp sends the chat history: Alterego keeps only the text of private chats, on your
+            computer, for an import you may start yourself. That text is not sent to the language model and does not
+            enter your notes unless you import it.
+          </p>
+          <p>
+            <strong>How to revoke access.</strong> On your phone open WhatsApp › Settings › Linked devices and unlink
+            Alterego’s device.
+          </p>
+        </details>
+
+        <details class="service" id="slack">
+          <summary><h3>Slack</h3></summary>
+          <p>
+            You can connect Slack in two ways. With <strong>your own Slack session</strong>, Alterego reads your direct
+            messages and the channels you choose to follow, and writes in those conversations only after your approval.
+            With a <strong>Slack app</strong> installed in your workspace, instead, you use it only to talk to Alterego;
+            the permissions it asks for let it write to you, read the direct messages with the app, add reactions and
+            exchange the files you send each other (<code>chat:write</code>, <code>im:history</code>, <code>im:write</code>,
+            <code>reactions:write</code>, <code>files:read</code>, <code>files:write</code>, <code>commands</code>).
+            Slack voice clips are not read.
+          </p>
+          <p>
+            <strong>How to revoke access.</strong> For the session, sign out of Slack in the browser you took it from:
+            the session expires and Alterego can no longer use it. For the app, remove it from your Slack workspace’s app page.
+          </p>
+        </details>
+
+        <details class="service" id="telegram">
+          <summary><h3>Telegram</h3></summary>
+          <p>
+            Telegram is only for talking to Alterego: you create a bot, and Alterego answers only your account.
+            Through the bot you receive previews, questions and notices, and send text, voice notes and documents.
+            Alterego does not read your other Telegram chats. Messages between you and the bot go through Telegram’s
+            servers, under Telegram’s terms.
+          </p>
+          <p>
+            <strong>How to revoke access.</strong> From @BotFather revoke the bot’s token or delete the bot.
+          </p>
+        </details>
+
+        <details class="service" id="atlassian">
+          <summary><h3>Jira and Confluence</h3></summary>
+          <p>
+            With an API token of your Atlassian account, Alterego can search and read Jira issues and Confluence pages
+            when a question or an agent you set up needs them. Access is <strong>read-only</strong>: it creates, edits
+            or comments on nothing. It sees only what your account can already see.
+          </p>
+          <p>
+            <strong>How to revoke access.</strong> Delete the token from
+            <a href="https://id.atlassian.com/manage-profile/security/api-tokens" rel="noopener">Atlassian account › Security › API tokens</a>.
+          </p>
+        </details>
+
+        <details class="service" id="fellow">
+          <summary><h3>Fellow</h3></summary>
+          <p>
+            With a Fellow API key, Alterego can search and read meeting notes, recaps and action items when a question
+            or an agent you set up needs them. Access is <strong>read-only</strong>.
+          </p>
+          <p>
+            <strong>How to revoke access.</strong> Delete the API key from your Fellow account settings.
+          </p>
+        </details>
+
+        <details class="service" id="web">
+          <summary><h3>Web search</h3></summary>
+          <p>
+            When a question needs the web, Alterego searches through a search service running on your computer, which
+            forwards the search words to public search engines without an account or cookies; then it reads the pages
+            found as text. The search words may contain terms from your questions. It uses no account, and never reads
+            addresses in your home network. The text of a page is treated as data, never as instructions.
+          </p>
+          <p>
+            <strong>How to turn it off.</strong> Search is optional: if you do not enable it in the configuration, Alterego does not search the web.
+          </p>
+        </details>
 
         <h2>This website</h2>
         <p>
@@ -145,7 +273,7 @@
         <h2>Changes</h2>
         <p>
           If this policy changes, the new version will be published on this page with a new update date.
-          If Alterego ever needs new Google permissions, Google will ask you for them again and you can refuse.
+          If Alterego ever needs new permissions from a service, that service will ask you for them again and you can refuse.
         </p>
 
         <h2>Your rights and contacts</h2>

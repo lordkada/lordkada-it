@@ -6,7 +6,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Informativa sulla privacy — Alterego</title>
-  <meta name="description" content="Come Alterego tratta i tuoi dati, compresi quelli di Gmail, Google Calendar e Google Tasks: cosa legge, perché, dove restano e come revocare l’accesso.">
+  <meta name="description" content="Come Alterego tratta i tuoi dati, servizio per servizio (Google, email, WhatsApp, Slack, Telegram, Jira, Confluence, Fellow, web): cosa legge, perché, dove restano e come revocare l’accesso.">
   <link rel="canonical" href="https://lordkada.it/alterego/privacy/">
   <link rel="alternate" hreflang="it" href="https://lordkada.it/alterego/privacy/">
   <link rel="alternate" hreflang="en" href="https://lordkada.it/alterego/en/privacy/">
@@ -48,47 +48,34 @@
         <h2>In breve</h2>
         <ul>
           <li>Alterego gira su un computer scelto da te, non su un servizio gestito da chi lo sviluppa.</li>
-          <li>I dati che legge, compresi quelli di Google, restano su quel computer: chi sviluppa Alterego non li riceve, non li vede e non li conserva.</li>
+          <li>Sei tu a decidere quali servizi collegare. I dati che legge da ciascuno restano su quel computer: chi sviluppa Alterego non li riceve, non li vede e non li conserva.</li>
           <li>Non li vendiamo, non li usiamo per pubblicità e non li usiamo per addestrare modelli di intelligenza artificiale.</li>
-          <li>Puoi revocare l’accesso al tuo account Google in qualsiasi momento.</li>
+          <li>Scrive o agisce a tuo nome solo dopo il tuo ok o entro le regole che hai abilitato tu.</li>
+          <li>Puoi revocare l’accesso a ciascun servizio in qualsiasi momento: per ognuno trovi come <a href="#servizi">più sotto</a>.</li>
         </ul>
 
         <h2>Chi è il titolare</h2>
         <p>
           Alterego è sviluppato da <strong>Carlo Alberto Degli Atti</strong>, Milano, Italia
-          (di seguito «noi»). Questa informativa riguarda l’applicazione Alterego e il suo accesso ai dati
-          del tuo account Google. Per qualsiasi domanda sulla privacy puoi scriverci ai recapiti indicati
-          in fondo alla pagina.
+          (di seguito «noi»). Questa informativa riguarda l’applicazione Alterego e il suo accesso ai servizi
+          che decidi di collegare, come Google, WhatsApp o Slack. Per qualsiasi domanda sulla privacy puoi
+          scriverci ai recapiti indicati in fondo alla pagina.
         </p>
         <p>
           Poiché Alterego gira su un computer che controlli tu, sei tu a decidere quali account collegare e dove
           tenere i dati: i dati trattati sul tuo computer restano sotto il tuo controllo.
-        </p>
-
-        <h2>Quali dati Google usa e perché</h2>
-        <p>Quando colleghi il tuo account Google, Alterego chiede solo questi permessi:</p>
-        <table class="scopes">
-          <thead><tr><th>Permesso</th><th>A cosa serve</th></tr></thead>
-          <tbody>
-            <tr><td><strong>Gmail, sola lettura</strong><br><code>gmail.readonly</code></td><td>Leggere le email in arrivo, scartare quelle di rumore (newsletter, promozioni, notifiche automatiche) e conservare il contesto delle conversazioni nella tua base di conoscenza, così da proporti come rispondere.</td></tr>
-            <tr><td><strong>Gmail, invio</strong><br><code>gmail.send</code></td><td>Inviare le email che approvi dopo averne visto l’anteprima, oppure le risposte automatiche brevi che hai abilitato tu stesso per conversazioni precise; queste ultime sono segnalate come tali e te ne viene dato conto.</td></tr>
-            <tr><td><strong>Google Calendar, eventi</strong><br><code>calendar.events</code></td><td>Leggere i tuoi impegni per darti il contesto e segnalare i conflitti; creare, spostare o cancellare gli eventi che gli chiedi o che approvi.</td></tr>
-            <tr><td><strong>Google Tasks</strong><br><code>tasks</code></td><td>Creare e aggiornare i promemoria che gli chiedi o che approvi.</td></tr>
-          </tbody>
-        </table>
-        <p>
-          Alterego non legge le email che erano già nella casella prima del collegamento, a meno che non sia
-          tu a chiederglielo: una domanda su un'email passata, l'importazione della storia di una conversazione o un
-          agente che hai impostato per seguire una ricerca. Non chiede accesso ad altri dati del tuo
-          account Google, come contatti, Drive, foto o posizione, e non usa i dati Google per pubblicità,
-          profilazione commerciale o scopi diversi dalle funzioni descritte qui.
+          I messaggi che ricevi contengono anche dati delle persone con cui scrivi: Alterego li tratta solo
+          per tuo conto, sul tuo computer, per le funzioni descritte qui.
         </p>
 
         <h2>Dove restano i dati</h2>
         <p>
-          Le email, gli eventi, i promemoria e le note che Alterego ne ricava sono conservati sul computer su cui è
-          installato, nella sua base dati e nella tua base di conoscenza. Il token di accesso a Google è salvato
-          sullo stesso computer, in un file leggibile solo dall’utente che esegue Alterego.
+          Messaggi, email, eventi, promemoria, documenti e le note che Alterego ne ricava sono conservati sul computer
+          su cui è installato, nella sua base dati e nella tua base di conoscenza. Le credenziali dei servizi
+          collegati (token, password per le app, chiavi) sono salvate sullo stesso computer e non lasciano mai quella macchina,
+          se non per parlare con il servizio a cui appartengono.
+          Anche la trascrizione dei messaggi vocali e la ricerca nelle tue note avvengono su quel computer:
+          l’audio non esce dalla macchina e non viene conservato.
           Chi sviluppa Alterego non gestisce server che ricevono, elaborano o conservano i tuoi dati.
           La sicurezza di quel computer (aggiornamenti, accessi, backup) è nelle mani di chi lo gestisce.
         </p>
@@ -97,15 +84,16 @@
         <p>
           Per capire i messaggi e scrivere le proposte, Alterego invia il testo necessario al <strong>modello linguistico
           che scegli tu</strong> nella configurazione: può girare sul tuo stesso computer oppure presso un fornitore
-          di tua scelta, alle condizioni di quel fornitore, e solo per eseguire la singola richiesta. Le email e gli inviti
-          che approvi arrivano, ovviamente, ai loro destinatari. Oltre a questo, i dati Google non sono condivisi con nessuno,
-          non sono venduti, non sono usati per pubblicità e non sono usati per sviluppare, migliorare o addestrare
-          modelli di intelligenza artificiale generici. Nessuna persona li legge, chi sviluppa Alterego compreso,
-          salvo te o i casi richiesti dalla legge.
+          di tua scelta, alle condizioni di quel fornitore, e solo per eseguire la singola richiesta. I messaggi, le email
+          e gli inviti che approvi arrivano, ovviamente, ai loro destinatari, attraverso il servizio da cui partono.
+          Ogni servizio collegato riceve solo ciò che serve per leggere o scrivere i tuoi dati presso di lui.
+          Oltre a questo, i tuoi dati non sono condivisi con nessuno, non sono venduti, non sono usati per pubblicità
+          e non sono usati per sviluppare, migliorare o addestrare modelli di intelligenza artificiale generici.
+          Nessuna persona li legge, chi sviluppa Alterego compreso, salvo te o i casi richiesti dalla legge.
         </p>
 
         <h2>Cosa arriva a chi sviluppa Alterego</h2>
-        <p>Nessun dato Google. Possono arrivare solo:</p>
+        <p>Nessun dato dei servizi collegati. Possono arrivare solo:</p>
         <ul>
           <li>una statistica settimanale di funzionamento, fatta solo di conteggi e con un identificativo anonimo, senza testi,
             nomi, indirizzi o contenuti: puoi spegnerla o scegliere di inviarla a mano;</li>
@@ -113,28 +101,166 @@
             indirizzi, numeri di telefono, nomi e testo dei messaggi.</li>
         </ul>
 
-        <h2>Uso limitato</h2>
-        <p>
-          L’uso e il trasferimento ad altre applicazioni delle informazioni ricevute dalle API di Google da parte
-          di Alterego rispettano le
-          <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Norme sui dati utente dei servizi API di Google</a>,
-          inclusi i requisiti di uso limitato (<span lang="en">Limited Use</span>).
-        </p>
-
         <h2>Per quanto tempo e come cancellarli</h2>
         <ul>
-          <li>I dati restano sul tuo computer finché non li cancelli: puoi eliminare in ogni momento le note dalla tua base di conoscenza o l’intera cartella dati di Alterego.</li>
-          <li>Puoi revocare l’accesso di Alterego al tuo account Google dalla pagina
-            <a href="https://myaccount.google.com/permissions" rel="noopener">Account Google › App di terze parti con accesso all’account</a>.
-            Da quel momento Alterego non può più leggere né scrivere i tuoi dati Google; per eliminare anche i dati già letti,
-            cancella il token e i dati dal computer su cui gira.</li>
+          <li>I messaggi così come arrivano sono tenuti per 90 giorni dopo essere stati elaborati (puoi cambiare questo periodo), poi vengono cancellati.</li>
+          <li>Le note che Alterego ne ricava restano nella tua base di conoscenza finché non le cancelli: puoi eliminarle in ogni momento, o eliminare l’intera cartella dati di Alterego.</li>
+          <li>Revocare l’accesso a un servizio impedisce ad Alterego di leggere o scrivere da quel momento in poi; per eliminare anche i dati già letti, cancella le credenziali e i dati dal computer su cui gira. Come revocare l’accesso a ciascun servizio è spiegato nella sua sezione qui sotto.</li>
         </ul>
 
-        <h2>Sicurezza</h2>
+        <h2 id="servizi">I servizi che puoi collegare</h2>
         <p>
-          Le comunicazioni con Google avvengono in modo cifrato. Alterego chiede solo i permessi elencati sopra
-          e agisce a tuo nome solo dopo il tuo ok o entro le regole che hai abilitato tu.
+          Ogni servizio è facoltativo e resta spento finché non lo configuri tu. Apri la sezione di quello che ti interessa
+          per sapere cosa legge, cosa scrive, con quali permessi e come revocare l’accesso.
         </p>
+        <ul class="toc">
+          <li><a href="#google">Google: Gmail, Google Calendar e Google Tasks</a></li>
+          <li><a href="#email">Email e calendari con password per le app</a></li>
+          <li><a href="#whatsapp">WhatsApp</a></li>
+          <li><a href="#slack">Slack</a></li>
+          <li><a href="#telegram">Telegram</a></li>
+          <li><a href="#atlassian">Jira e Confluence</a></li>
+          <li><a href="#fellow">Fellow</a></li>
+          <li><a href="#web">Ricerca sul web</a></li>
+        </ul>
+
+        <details class="service" id="google" open>
+          <summary><h3>Google: Gmail, Google Calendar e Google Tasks</h3></summary>
+          <p>Quando colleghi il tuo account Google, Alterego chiede solo questi permessi:</p>
+          <table class="scopes">
+            <thead><tr><th>Permesso</th><th>A cosa serve</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Gmail, sola lettura</strong><br><code>gmail.readonly</code></td><td>Leggere le email in arrivo, scartare quelle di rumore (newsletter, promozioni, notifiche automatiche) e conservare il contesto delle conversazioni nella tua base di conoscenza, così da proporti come rispondere.</td></tr>
+              <tr><td><strong>Gmail, invio</strong><br><code>gmail.send</code></td><td>Inviare le email che approvi dopo averne visto l’anteprima, oppure le risposte automatiche brevi che hai abilitato tu stesso per conversazioni precise; queste ultime sono segnalate come tali e te ne viene dato conto.</td></tr>
+              <tr><td><strong>Google Calendar, eventi</strong><br><code>calendar.events</code></td><td>Leggere i tuoi impegni per darti il contesto e segnalare i conflitti; creare, spostare o cancellare gli eventi che gli chiedi o che approvi.</td></tr>
+              <tr><td><strong>Google Tasks</strong><br><code>tasks</code></td><td>Creare e aggiornare i promemoria che gli chiedi o che approvi.</td></tr>
+            </tbody>
+          </table>
+          <p>
+            Alterego non legge le email che erano già nella casella prima del collegamento, a meno che non sia
+            tu a chiederglielo: una domanda su un'email passata, l'importazione della storia di una conversazione o un
+            agente che hai impostato per seguire una ricerca. Gli allegati delle email non vengono scaricati senza il tuo ok.
+            Non chiede accesso ad altri dati del tuo account Google, come contatti, Drive, foto o posizione, e non usa
+            i dati Google per pubblicità, profilazione commerciale o scopi diversi dalle funzioni descritte qui.
+            Il token di accesso a Google è salvato in un file leggibile solo dall’utente che esegue Alterego, e le
+            comunicazioni con Google avvengono in modo cifrato.
+          </p>
+          <p>
+            <strong>Uso limitato.</strong> L’uso e il trasferimento ad altre applicazioni delle informazioni ricevute dalle
+            API di Google da parte di Alterego rispettano le
+            <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Norme sui dati utente dei servizi API di Google</a>,
+            inclusi i requisiti di uso limitato (<span lang="en">Limited Use</span>). I dati Google non sono trasferiti
+            a terzi se non al modello linguistico che scegli tu, solo per eseguire le funzioni descritte qui.
+          </p>
+          <p>
+            <strong>Come revocare l’accesso.</strong> Dalla pagina
+            <a href="https://myaccount.google.com/permissions" rel="noopener">Account Google › App di terze parti con accesso all’account</a>.
+            Da quel momento Alterego non può più leggere né scrivere i tuoi dati Google.
+          </p>
+        </details>
+
+        <details class="service" id="email">
+          <summary><h3>Email e calendari con password per le app</h3></summary>
+          <p>
+            Al posto del collegamento con Google, oppure per altri account di posta, puoi collegare una casella con il suo
+            indirizzo e una <strong>password per le app</strong> creata apposta. Alterego legge la posta in arrivo e invia
+            le email che approvi attraverso i server di posta di quell’account, con connessioni cifrate. Con lo stesso
+            accesso può leggere e aggiornare il calendario dell’account; con un indirizzo privato del calendario
+            (in formato ICS) lo legge soltanto. Valgono le stesse regole delle email Google: niente lettura delle
+            email già presenti senza una tua richiesta, niente invio senza il tuo ok.
+          </p>
+          <p>
+            <strong>Come revocare l’accesso.</strong> Elimina la password per le app dalle impostazioni di sicurezza del tuo
+            account di posta; per un indirizzo privato del calendario, reimpostalo dalle impostazioni del calendario.
+          </p>
+        </details>
+
+        <details class="service" id="whatsapp">
+          <summary><h3>WhatsApp</h3></summary>
+          <p>
+            Alterego si collega al tuo WhatsApp come <strong>dispositivo collegato</strong>, come fa WhatsApp Web.
+            Legge le chat private e solo i gruppi che scegli di seguire; gli altri gruppi sono esclusi.
+            I messaggi vocali sono trascritti sul tuo computer. Delle foto legge solo la didascalia: l’immagine è tenuta
+            soltanto nelle chat seguite da un agente che hai impostato, ed è cancellata insieme ai messaggi; altrimenti
+            è scartata subito. Scrive solo ai contatti e ai gruppi che segui, dopo il tuo ok o entro le regole che hai abilitato tu.
+          </p>
+          <p>
+            Al primo collegamento WhatsApp trasmette lo storico delle chat: Alterego ne conserva solo il testo delle chat
+            private, sul tuo computer, per un’eventuale importazione che avvii tu. Quel testo non viene inviato al modello
+            linguistico e non entra nelle tue note finché non lo importi.
+          </p>
+          <p>
+            <strong>Come revocare l’accesso.</strong> Sul telefono apri WhatsApp › Impostazioni › Dispositivi collegati
+            e scollega il dispositivo di Alterego.
+          </p>
+        </details>
+
+        <details class="service" id="slack">
+          <summary><h3>Slack</h3></summary>
+          <p>
+            Puoi collegare Slack in due modi. Con la <strong>tua sessione di Slack</strong>, Alterego legge i tuoi messaggi
+            diretti e i canali che scegli di seguire, e scrive in quelle conversazioni solo dopo il tuo ok. Con un’<strong>app
+            Slack</strong> installata nel tuo spazio di lavoro, invece, la usi solo per parlare con Alterego; i permessi
+            chiesti servono a scriverti, leggere i messaggi diretti con l’app, aggiungere reazioni e scambiare i file
+            che vi mandate (<code>chat:write</code>, <code>im:history</code>, <code>im:write</code>,
+            <code>reactions:write</code>, <code>files:read</code>, <code>files:write</code>, <code>commands</code>).
+            I messaggi vocali di Slack non vengono letti.
+          </p>
+          <p>
+            <strong>Come revocare l’accesso.</strong> Per la sessione, esci da Slack nel browser da cui l’hai presa:
+            la sessione scade e Alterego non può più usarla. Per l’app, rimuovila dalla pagina delle app del tuo spazio di lavoro Slack.
+          </p>
+        </details>
+
+        <details class="service" id="telegram">
+          <summary><h3>Telegram</h3></summary>
+          <p>
+            Telegram serve solo per parlare con Alterego: crei tu un bot, e Alterego risponde soltanto al tuo account.
+            Attraverso il bot ricevi anteprime, domande e avvisi, e mandi testi, vocali e documenti. Alterego non legge
+            le tue altre chat Telegram. I messaggi tra te e il bot passano dai server di Telegram, alle condizioni di Telegram.
+          </p>
+          <p>
+            <strong>Come revocare l’accesso.</strong> Da @BotFather revoca il token del bot o elimina il bot.
+          </p>
+        </details>
+
+        <details class="service" id="atlassian">
+          <summary><h3>Jira e Confluence</h3></summary>
+          <p>
+            Con un token API del tuo account Atlassian, Alterego può cercare e leggere ticket di Jira e pagine di
+            Confluence quando una domanda o un agente che hai impostato ne ha bisogno. L’accesso è in <strong>sola
+            lettura</strong>: non crea, modifica o commenta nulla. Vede solo ciò che il tuo account può già vedere.
+          </p>
+          <p>
+            <strong>Come revocare l’accesso.</strong> Elimina il token dalla pagina
+            <a href="https://id.atlassian.com/manage-profile/security/api-tokens" rel="noopener">Account Atlassian › Sicurezza › Token API</a>.
+          </p>
+        </details>
+
+        <details class="service" id="fellow">
+          <summary><h3>Fellow</h3></summary>
+          <p>
+            Con una chiave API di Fellow, Alterego può cercare e leggere note delle riunioni, riepiloghi e azioni da fare
+            quando una domanda o un agente che hai impostato ne ha bisogno. L’accesso è in <strong>sola lettura</strong>.
+          </p>
+          <p>
+            <strong>Come revocare l’accesso.</strong> Elimina la chiave API dalle impostazioni del tuo account Fellow.
+          </p>
+        </details>
+
+        <details class="service" id="web">
+          <summary><h3>Ricerca sul web</h3></summary>
+          <p>
+            Quando una domanda ha bisogno del web, Alterego cerca attraverso un servizio di ricerca che gira sul tuo
+            computer e inoltra le parole cercate ai motori di ricerca pubblici, senza account e senza cookie; poi legge
+            le pagine trovate come testo. Le parole cercate possono contenere termini delle tue domande. Non usa alcun
+            account, e non legge mai indirizzi della tua rete di casa. Il testo delle pagine è trattato come dato,
+            mai come istruzione.
+          </p>
+          <p>
+            <strong>Come spegnerla.</strong> La ricerca è facoltativa: se non la attivi nella configurazione, Alterego non cerca sul web.
+          </p>
+        </details>
 
         <h2>Questo sito</h2>
         <p>
@@ -149,8 +275,8 @@
         <h2>Modifiche</h2>
         <p>
           Se questa informativa cambia, la nuova versione sarà pubblicata su questa pagina con una nuova data
-          di aggiornamento. Se Alterego avrà bisogno di nuovi permessi Google, Google te li chiederà di nuovo
-          e potrai rifiutarli.
+          di aggiornamento. Se Alterego avrà bisogno di nuovi permessi da un servizio, sarà quel servizio a chiederteli
+          di nuovo e potrai rifiutarli.
         </p>
 
         <h2>I tuoi diritti e i contatti</h2>

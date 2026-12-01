@@ -28,7 +28,7 @@
       <nav aria-label="Principale">
         <a href="#what">Cosa fa</a>
         <a href="#principles">Principi</a>
-        <a href="#google">Dati Google</a>
+        <a href="#connectors">Connettori</a>
         <a href="#status">Stato</a>
         <a href="privacy/">Privacy</a>
       </nav>
@@ -112,19 +112,59 @@
       </div>
     </section>
 
-    <section id="google" class="section alt">
-      <div class="wrap two-col">
-        <h2><span class="mono num">03</span> Dati Google</h2>
-        <div class="prose">
-          <p>
-            Se lo colleghi al tuo account Google, Alterego legge Gmail per tenere il contesto delle tue conversazioni,
-            invia le email che approvi, e gestisce gli eventi di Google Calendar e i promemoria di Google Tasks che gli chiedi.
-            Lo fa dal computer su cui è installato: i dati non vengono inviati a chi sviluppa Alterego,
-            non sono venduti e non servono ad addestrare modelli.
-          </p>
-          <p>
-            Quali permessi chiede, perché e come revocarli è scritto nell’<a href="privacy/">informativa sulla privacy</a>.
-          </p>
+    <section id="connectors" class="section alt">
+      <div class="wrap">
+        <h2><span class="mono num">03</span> Connettori</h2>
+        <p class="section-lead">Alterego si collega solo ai servizi che scegli tu, ognuno facoltativo e spento finché non lo configuri. Lavora dal computer su cui è installato: i dati non vengono inviati a chi lo sviluppa, non sono venduti e non servono ad addestrare modelli. Per ogni servizio, l’informativa dice cosa legge, cosa scrive, con quali permessi e come revocare l’accesso.</p>
+        <div class="cards connectors">
+          <article class="card" id="google">
+            <p class="tag mono">legge · scrive</p>
+            <h3>Google</h3>
+            <p>Gmail, Google Calendar e Google Tasks: legge la posta in arrivo, invia le email che approvi, gestisce eventi e promemoria.</p>
+            <a class="more" href="privacy/#google">Privacy →</a>
+          </article>
+          <article class="card">
+            <p class="tag mono">legge · scrive</p>
+            <h3>Email e calendari</h3>
+            <p>Qualsiasi casella di posta con una password per le app, e i calendari dello stesso account o un indirizzo ICS in sola lettura.</p>
+            <a class="more" href="privacy/#email">Privacy →</a>
+          </article>
+          <article class="card">
+            <p class="tag mono">legge · scrive</p>
+            <h3>WhatsApp</h3>
+            <p>Collegato come dispositivo, come WhatsApp Web: chat private e solo i gruppi che scegli di seguire.</p>
+            <a class="more" href="privacy/#whatsapp">Privacy →</a>
+          </article>
+          <article class="card">
+            <p class="tag mono">legge · scrive</p>
+            <h3>Slack</h3>
+            <p>I tuoi messaggi diretti e i canali che segui; oppure un’app Slack per parlare con Alterego.</p>
+            <a class="more" href="privacy/#slack">Privacy →</a>
+          </article>
+          <article class="card">
+            <p class="tag mono">ti parla</p>
+            <h3>Telegram</h3>
+            <p>Il canale con cui parli ad Alterego: un bot tuo, che risponde solo a te.</p>
+            <a class="more" href="privacy/#telegram">Privacy →</a>
+          </article>
+          <article class="card">
+            <p class="tag mono">sola lettura</p>
+            <h3>Jira e Confluence</h3>
+            <p>Cerca e legge ticket e pagine quando una domanda ne ha bisogno, senza modificare nulla.</p>
+            <a class="more" href="privacy/#atlassian">Privacy →</a>
+          </article>
+          <article class="card">
+            <p class="tag mono">sola lettura</p>
+            <h3>Fellow</h3>
+            <p>Cerca e legge note delle riunioni, riepiloghi e azioni da fare.</p>
+            <a class="more" href="privacy/#fellow">Privacy →</a>
+          </article>
+          <article class="card">
+            <p class="tag mono">cerca</p>
+            <h3>Web</h3>
+            <p>Cerca sul web da casa tua, senza account, e legge le pagine trovate come testo.</p>
+            <a class="more" href="privacy/#web">Privacy →</a>
+          </article>
         </div>
       </div>
     </section>
