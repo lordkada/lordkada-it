@@ -17,3 +17,18 @@
   var year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 })();
+
+(function () {
+  // Open a connector's section when the address points at it, and all of them for printing.
+  function openTarget() {
+    var id = decodeURIComponent(location.hash.slice(1));
+    var el = id && document.getElementById(id);
+    if (el && el.tagName === "DETAILS") { el.open = true; el.scrollIntoView(); }
+  }
+  openTarget();
+  window.addEventListener("hashchange", openTarget);
+  window.addEventListener("beforeprint", function () {
+    var all = document.querySelectorAll("details.service");
+    for (var i = 0; i < all.length; i++) all[i].open = true;
+  });
+})();
