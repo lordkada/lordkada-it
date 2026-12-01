@@ -247,3 +247,9 @@ h2 .num { color: var(--accent); font-size: 14px; vertical-align: middle; margin-
 .service .scopes { width: calc(100% - 36px); }
 @media (min-width: 601px) { .service .scopes td:first-child { width: 30%; } .service .scopes code { word-break: normal; white-space: nowrap; } }
 @media print { .service > summary::before { display: none; } }
+.section-lead { color: var(--muted); font-size: 16px; max-width: 760px; margin: 0 0 24px; }
+.cards.connectors { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1000px) { .cards.connectors { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .cards.connectors { grid-template-columns: 1fr; } }
+.cards.connectors .card { display: flex; flex-direction: column; padding: 20px; }
+.cards.connectors .card .more { margin-top: auto; padding-top: 14px; }

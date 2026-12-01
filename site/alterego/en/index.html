@@ -28,7 +28,7 @@
       <nav aria-label="Main">
         <a href="#what">What it does</a>
         <a href="#principles">Principles</a>
-        <a href="#google">Google data</a>
+        <a href="#connectors">Connectors</a>
         <a href="#status">Status</a>
         <a href="privacy/">Privacy</a>
       </nav>
@@ -112,19 +112,59 @@
       </div>
     </section>
 
-    <section id="google" class="section alt">
-      <div class="wrap two-col">
-        <h2><span class="mono num">03</span> Google data</h2>
-        <div class="prose">
-          <p>
-            If you connect it to your Google account, Alterego reads Gmail to keep the context of your conversations,
-            sends the emails you approve, and manages the Google Calendar events and Google Tasks reminders you ask for.
-            It does so from the computer it is installed on: the data is not sent to Alterego’s developer,
-            is not sold and is not used to train models.
-          </p>
-          <p>
-            Which permissions it asks for, why, and how to revoke them is in the <a href="privacy/">privacy policy</a>.
-          </p>
+    <section id="connectors" class="section alt">
+      <div class="wrap">
+        <h2><span class="mono num">03</span> Connectors</h2>
+        <p class="section-lead">Alterego connects only to the services you choose, each optional and off until you configure it. It works from the computer it is installed on: the data is not sent to its developer, is not sold and is not used to train models. For each service, the privacy policy says what it reads, what it writes, with which permissions and how to revoke access.</p>
+        <div class="cards connectors">
+          <article class="card" id="google">
+            <p class="tag mono">reads · writes</p>
+            <h3>Google</h3>
+            <p>Gmail, Google Calendar and Google Tasks: reads incoming mail, sends the emails you approve, manages events and reminders.</p>
+            <a class="more" href="privacy/#google">Privacy →</a>
+          </article>
+          <article class="card">
+            <p class="tag mono">reads · writes</p>
+            <h3>Email and calendars</h3>
+            <p>Any mailbox with an app password, and the same account’s calendars or a read-only ICS address.</p>
+            <a class="more" href="privacy/#email">Privacy →</a>
+          </article>
+          <article class="card">
+            <p class="tag mono">reads · writes</p>
+            <h3>WhatsApp</h3>
+            <p>Linked as a device, like WhatsApp Web: private chats and only the groups you choose to follow.</p>
+            <a class="more" href="privacy/#whatsapp">Privacy →</a>
+          </article>
+          <article class="card">
+            <p class="tag mono">reads · writes</p>
+            <h3>Slack</h3>
+            <p>Your direct messages and the channels you follow; or a Slack app to talk to Alterego.</p>
+            <a class="more" href="privacy/#slack">Privacy →</a>
+          </article>
+          <article class="card">
+            <p class="tag mono">talks to you</p>
+            <h3>Telegram</h3>
+            <p>The channel you talk to Alterego on: your own bot, answering only you.</p>
+            <a class="more" href="privacy/#telegram">Privacy →</a>
+          </article>
+          <article class="card">
+            <p class="tag mono">read-only</p>
+            <h3>Jira and Confluence</h3>
+            <p>Searches and reads issues and pages when a question needs them, changing nothing.</p>
+            <a class="more" href="privacy/#atlassian">Privacy →</a>
+          </article>
+          <article class="card">
+            <p class="tag mono">read-only</p>
+            <h3>Fellow</h3>
+            <p>Searches and reads meeting notes, recaps and action items.</p>
+            <a class="more" href="privacy/#fellow">Privacy →</a>
+          </article>
+          <article class="card">
+            <p class="tag mono">searches</p>
+            <h3>Web</h3>
+            <p>Searches the web from your home, with no account, and reads the pages found as text.</p>
+            <a class="more" href="privacy/#web">Privacy →</a>
+          </article>
         </div>
       </div>
     </section>
