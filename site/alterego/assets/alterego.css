@@ -253,3 +253,12 @@ h2 .num { color: var(--accent); font-size: 14px; vertical-align: middle; margin-
 @media (max-width: 600px) { .cards.connectors { grid-template-columns: 1fr; } }
 .cards.connectors .card { display: flex; flex-direction: column; padding: 20px; }
 .cards.connectors .card .more { margin-top: auto; padding-top: 14px; }
+
+/* Features: four cards, each with a short list */
+.cards.features { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1000px) { .cards.features { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .cards.features { grid-template-columns: 1fr; } }
+.feature-list { margin: 0; padding-left: 18px; color: var(--muted); font-size: 15px; }
+.feature-list li { margin: 0 0 8px; }
+.feature-list li:last-child { margin-bottom: 0; }
+.feature-list li::marker { color: var(--accent-2); }
