@@ -15,6 +15,10 @@ Personal single-page site for Carlo Alberto Degli Atti, served by GitHub Pages o
     absolute `https://lordkada.it/` URLs. On a move, update the canonical, `hreflang` and
     `og:` URLs in its four pages. `alterego/assets/logo.svg` is the logo; the PNGs next to it
     are renders of it (120 px for the Google OAuth consent screen, 512 px for previews).
+    The waiting list (`#waitlist`) embeds a Tally form, one per language, named by the
+    `data-form` attribute in each page; `alterego.js` loads it only when the visitor presses
+    the button and passes `?ref=` or `?utm_source=` on as the hidden field `source`. The two
+    index pages allow it with `frame-src https://tally.so` in their CSP.
   - `llms.txt` — a Markdown summary of the profile for LLMs and AI crawlers.
 - `cv/` — the CV sources (`cv-it.html`, `cv-en.html`, `cv.css`). Not deployed.
 - `scripts/build-cv.sh` — renders `cv/` to `site/assets/carlo-alberto-degli-atti-cv{,-en}.pdf`.

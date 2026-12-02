@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; frame-src https://tally.so; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Alterego — l’agente personale che agisce solo con il tuo ok</title>
   <meta name="description" content="Alterego è un agente personale: segue posta e messaggi, ne conserva il contesto nella tua base di conoscenza e propone come agire. Agisce solo dopo un tuo ok esplicito e gira a casa tua.">
@@ -34,6 +34,7 @@
         <a href="#principles">Principi</a>
         <a href="#connectors">Connettori</a>
         <a href="#status">Stato</a>
+        <a href="#waitlist">Lista d’attesa</a>
         <a href="privacy/">Privacy</a>
       </nav>
       <div class="lang" role="group" aria-label="Lingua">
@@ -68,6 +69,7 @@
             <a class="btn" href="#principles">Principi</a>
             <a class="btn" href="#connectors">Connettori</a>
             <a class="btn" href="#status">Stato</a>
+            <a class="btn" href="#waitlist">Lista d’attesa</a>
             <a class="btn" href="privacy/">Privacy</a>
           </div>
         </div>
@@ -164,7 +166,7 @@
                 <td data-label="Chatbot generici">subito</td>
                 <td data-label="Assistenti in cloud">subito</td>
                 <td data-label="Bot e automazioni">una configurazione</td>
-                <td data-label="Alterego" class="us"><span>va installato su un tuo computer. Vuoi provarlo tra i primi? <a href="https://www.linkedin.com/in/lordkada/" rel="noopener">Scrivimi su LinkedIn</a></span></td>
+                <td data-label="Alterego" class="us"><span>va installato su un tuo computer. Vuoi provarlo tra i primi? <a href="#waitlist">Iscriviti alla lista d’attesa</a></span></td>
               </tr>
             </tbody>
           </table>
@@ -397,8 +399,23 @@
             <strong>Alterego è in sviluppo</strong> e oggi lo uso per me. Non è ancora disponibile al pubblico
             né rilasciato come open source. Quando ci saranno novità le racconterò qui e su
             <a href="https://lordkada.medium.com/" rel="noopener">Medium</a>.
+            Se vuoi provarlo tra i primi, iscriviti alla <a href="#waitlist">lista d’attesa</a>.
           </p>
           <p><a class="more" href="https://lordkada.it/">Chi lo sviluppa: Carlo Alberto Degli Atti →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="waitlist" class="section alt">
+      <div class="wrap two-col">
+        <h2><span class="mono num">09</span> Lista d’attesa</h2>
+        <div>
+          <p class="section-lead">Ti piacerebbe provarlo tra i primi? Lascia la tua email e qualche riga su cosa vorresti che facesse per te: le risposte mi aiutano a capire a chi serve e cosa costruire prima.</p>
+          <div class="waitlist" data-form="TALLY_FORM_IT" data-title="Modulo della lista d’attesa di Alterego">
+            <button class="btn primary waitlist-open" type="button">Iscriviti alla lista d’attesa</button>
+            <p class="waitlist-note">Il modulo è di Tally e si carica solo quando premi il pulsante. Cosa raccolgo e come cancellarti: <a href="privacy/#waitlist">privacy</a>.</p>
+            <noscript><p class="waitlist-note"><a href="https://tally.so/r/TALLY_FORM_IT" rel="noopener">Apri il modulo su Tally</a></p></noscript>
+          </div>
         </div>
       </div>
     </section>
