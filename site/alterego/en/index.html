@@ -63,7 +63,11 @@
             <a class="btn primary" href="#what">What it does</a>
             <a class="btn" href="#why">Why Alterego</a>
             <a class="btn" href="#features">Features</a>
+            <a class="btn" href="#cases">Use cases</a>
             <a class="btn" href="#architecture">Architecture</a>
+            <a class="btn" href="#principles">Principles</a>
+            <a class="btn" href="#connectors">Connectors</a>
+            <a class="btn" href="#status">Status</a>
             <a class="btn" href="privacy/">Privacy</a>
           </div>
         </div>
@@ -125,7 +129,7 @@
                 <td data-label="General chatbots">hidden or limited to the chat</td>
                 <td data-label="Cloud assistants">managed by the service</td>
                 <td data-label="Bots and automations">none</td>
-                <td data-label="Alterego" class="us">text notes you read and correct</td>
+                <td data-label="Alterego" class="us">text notes you read and correct, tidied every night</td>
               </tr>
               <tr>
                 <th scope="row">Who gives it orders</th>
@@ -178,8 +182,8 @@
             <h3>Your memory</h3>
             <ul class="feature-list">
               <li>Your conversations create and update notes on people, projects and things to do.</li>
-              <li>Notes stay readable: a short summary at the top, while older lines move to an archive where they can still be searched.</li>
-              <li>It links notes to each other: who works with whom, where a project belongs.</li>
+              <li>At night it tidies the memory on its own: it archives older lines, which stay searchable, summarises long notes and sets aside outdated ones. In the morning it tells you what it moved.</li>
+              <li>It links notes to each other, even when none of them says so: who works with whom, where a project belongs, what several people have in common.</li>
               <li>It reads documents (PDF, Word, slide decks) and summarises them chapter by chapter.</li>
               <li>You can also edit notes by hand: every change stays in the history, can be compared and rolled back to an earlier version.</li>
             </ul>
@@ -274,7 +278,7 @@
               <div class="arch-inner">
                 <div class="arch-node conn"><strong>Connectors</strong><span>read and act</span></div>
                 <span class="arch-arrow"></span>
-                <div class="arch-node"><strong>Memory</strong><span>notes, archive, index</span></div>
+                <div class="arch-node"><strong>Memory</strong><span>notes, archive, index; tidied at night</span></div>
                 <span class="arch-arrow"></span>
                 <div class="arch-node"><strong>Proposals</strong><span>replies, events, reminders</span></div>
                 <p class="arch-loop mono">approved actions, through the connectors</p>
@@ -295,7 +299,7 @@
           <li><strong>Everything starts from your home.</strong> Alterego reads the services you connect and, after your approval, acts on those same services; nobody on the internet can connect to it.</li>
           <li><strong>Models propose, code decides.</strong> No model writes straight into your notes or sends messages: proposals go through fixed rules and, when needed, your approval.</li>
           <li><strong>Models get only what they need.</strong> Different tasks use different models, and each gets only the slice of context it needs, never the whole memory. With local models nothing leaves.</li>
-          <li><strong>Readable memory, with its history.</strong> Notes are text files on your computer that you can read and correct; every change stays in the history. Voice transcription and the search index run locally.</li>
+          <li><strong>Readable memory, with its history.</strong> Notes are text files on your computer that you can read and correct; every change stays in the history. At night Alterego tidies, summarises and links them, always locally, and in the morning tells you what changed. Voice transcription and the search index run locally.</li>
         </ul>
       </div>
     </section>

@@ -98,7 +98,9 @@ h1 { font-size: clamp(40px, 7vw, 76px); line-height: 1.02; letter-spacing: -0.03
 }
 .lead { max-width: 680px; color: var(--muted); font-size: 18px; margin: 0 0 32px; }
 .lead strong { color: var(--text); font-weight: 600; }
+/* The hero's buttons stand in for the header menu, so they show only where the menu is hidden */
 .cta { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (min-width: 1101px) { .cta { display: none; } }
 .btn {
   display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border-radius: 10px;
   border: 1px solid var(--line); background: var(--surface); text-decoration: none;
