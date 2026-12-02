@@ -351,3 +351,4 @@ h2 .num { color: var(--accent); font-size: 14px; vertical-align: middle; margin-
 /* Principles: four cards, two by two */
 .cards.two { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 600px) { .cards.two { grid-template-columns: 1fr; } }
+.why .us a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
