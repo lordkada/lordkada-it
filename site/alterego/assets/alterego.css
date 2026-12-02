@@ -366,10 +366,3 @@ h2 .num { color: var(--accent); font-size: 14px; vertical-align: middle; margin-
 .hero-cta .btn { height: 48px; padding: 0 24px; font-size: 16px; }
 .hero-cta-note { margin: 0; color: var(--muted); font-size: 14px; max-width: 320px; }
 .cta .btn { height: 38px; padding: 0 14px; font-size: 14px; }
-.nav-cta {
-  flex: none; display: inline-flex; align-items: center; height: 34px; padding: 0 14px; border-radius: 8px;
-  background: var(--accent); color: var(--accent-ink); text-decoration: none; font-size: 14px; font-weight: 500; white-space: nowrap;
-}
-.nav-cta:hover { filter: brightness(1.08); }
-.lang + .nav-cta { margin-left: 12px; }
-@media (max-width: 420px) { .nav-inner { gap: 12px; } .brand-text { display: none; } .nav-cta { padding: 0 10px; font-size: 13px; } }
