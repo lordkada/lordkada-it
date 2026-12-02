@@ -270,7 +270,7 @@
       <div class="wrap">
         <h2><span class="mono num">05</span> Architettura</h2>
         <p class="section-lead">Come passano i dati, a grandi linee. Tutto gira su un computer che controlli tu.</p>
-        <figure class="arch" role="img" aria-label="Schema: Alterego legge i tuoi servizi attraverso i connettori sul tuo computer, ne tiene il contesto nella memoria e ti fa delle proposte; dopo il tuo ok agisce sugli stessi servizi attraverso gli stessi connettori. Ai modelli linguistici va solo il contesto che serve.">
+        <figure class="arch" role="img" aria-label="Schema: Alterego legge i tuoi servizi attraverso i connettori sul tuo computer, ne tiene il contesto nella memoria, dove lavorano gli agenti, di libreria o creati da te, che ti fanno delle proposte; dopo il tuo ok agisce sugli stessi servizi attraverso gli stessi connettori. Ai modelli linguistici va solo il contesto che serve.">
           <div class="arch-flow" aria-hidden="true">
             <div class="arch-node ext"><strong>I tuoi servizi</strong><span>posta, calendario, messaggi, lavoro</span></div>
             <div class="arch-pair p1">
@@ -282,7 +282,9 @@
               <div class="arch-inner">
                 <div class="arch-node conn"><strong>Connettori</strong><span>leggono e agiscono</span></div>
                 <span class="arch-arrow"></span>
-                <div class="arch-node"><strong>Memoria</strong><span>note, archivio, indice; riordinata di notte</span></div>
+                <div class="arch-node"><strong>Memoria</strong><span>note, archivio, indice</span></div>
+                <span class="arch-arrow both"></span>
+                <div class="arch-node agents"><strong>Agenti</strong><span>di libreria e creati da te</span></div>
                 <span class="arch-arrow"></span>
                 <div class="arch-node"><strong>Proposte</strong><span>risposte, eventi, promemoria</span></div>
                 <p class="arch-loop mono">azioni approvate, attraverso i connettori</p>
@@ -300,10 +302,11 @@
           </div>
         </figure>
         <ul class="arch-points">
+          <li class="wide"><strong>Gli agenti fanno il lavoro.</strong> Alcuni arrivano con Alterego: c’è chi parla con le persone a nome tuo, chi ti avvisa dei messaggi che aspettano una risposta o degli impegni in scadenza, chi di notte riordina, riassume e collega la memoria e al mattino ti dice cosa ha cambiato. Altri li crei tu in chat, per seguire un obiettivo nel tempo, e puoi leggerli e modificarli come le note. Lavorano tutti sulla stessa memoria e ti parlano con una sola voce.</li>
           <li><strong>Tutto parte da casa tua.</strong> Alterego legge i servizi che colleghi e, dopo il tuo ok, agisce su quegli stessi servizi; da internet nessuno può collegarsi a lui.</li>
           <li><strong>I modelli propongono, il codice decide.</strong> Nessun modello scrive direttamente nelle tue note o invia messaggi: le proposte passano da regole fisse e, quando serve, dal tuo ok.</li>
           <li><strong>Ai modelli solo il necessario.</strong> Compiti diversi usano modelli diversi, e ognuno riceve solo il pezzo di contesto che gli serve, mai tutta la memoria. Con modelli locali non esce nulla.</li>
-          <li><strong>Memoria leggibile, con la sua storia.</strong> Le note sono file di testo sul tuo computer, che puoi leggere e correggere; ogni modifica resta nella cronologia. Di notte Alterego le riordina, le riassume e le collega, sempre in locale, e al mattino ti dice cosa ha cambiato. Trascrizione dei vocali e indice per le ricerche girano in locale.</li>
+          <li><strong>Memoria leggibile, con la sua storia.</strong> Le note sono file di testo sul tuo computer, che puoi leggere e correggere; ogni modifica resta nella cronologia. Trascrizione dei vocali e indice per le ricerche girano in locale.</li>
         </ul>
       </div>
     </section>
