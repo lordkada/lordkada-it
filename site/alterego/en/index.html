@@ -120,18 +120,18 @@
                 <td data-label="Alterego" class="us">on your computer</td>
               </tr>
               <tr>
-                <th scope="row">What it knows about you</th>
-                <td data-label="General chatbots">what you type or attach</td>
-                <td data-label="Cloud assistants">the provider’s own services</td>
-                <td data-label="Bots and automations">only the data of the flow you set up</td>
-                <td data-label="Alterego" class="us">everything coming from the connectors you set up</td>
-              </tr>
-              <tr>
                 <th scope="row">Memory</th>
                 <td data-label="General chatbots">hidden or limited to the chat</td>
                 <td data-label="Cloud assistants">managed by the service</td>
                 <td data-label="Bots and automations">none</td>
                 <td data-label="Alterego" class="us">text notes you read and correct</td>
+              </tr>
+              <tr>
+                <th scope="row">Who gives it orders</th>
+                <td data-label="General chatbots">whoever writes in the chat, pasted text included</td>
+                <td data-label="Cloud assistants">varies</td>
+                <td data-label="Bots and automations">the rule, on every incoming message</td>
+                <td data-label="Alterego" class="us">only you, from a separate channel: people who write to you cannot give it orders</td>
               </tr>
               <tr>
                 <th scope="row">Before acting</th>
@@ -159,7 +159,7 @@
                 <td data-label="General chatbots">right away</td>
                 <td data-label="Cloud assistants">right away</td>
                 <td data-label="Bots and automations">some setup</td>
-                <td data-label="Alterego" class="us">installed on a computer of yours</td>
+                <td data-label="Alterego" class="us"><span>installed on a computer of yours. Want to be an early adopter? <a href="https://www.linkedin.com/in/lordkada/" rel="noopener">Write to me on LinkedIn</a></span></td>
               </tr>
             </tbody>
           </table>
@@ -180,6 +180,7 @@
               <li>Notes stay readable: a short summary at the top, while older lines move to an archive where they can still be searched.</li>
               <li>It links notes to each other: who works with whom, where a project belongs.</li>
               <li>It reads documents (PDF, Word, slide decks) and summarises them chapter by chapter.</li>
+              <li>You can also edit notes by hand: every change stays in the history, can be compared and rolled back to an earlier version.</li>
             </ul>
           </article>
           <article class="card">
@@ -200,6 +201,7 @@
               <li>Calendar events, with conflicts already in the preview.</li>
               <li>Reminders, synced with Google Tasks.</li>
               <li>Changes to your notes, with a preview and undo.</li>
+              <li>Proposals that are no longer needed withdraw themselves, for instance when you have already replied yourself.</li>
             </ul>
           </article>
           <article class="card">
@@ -261,7 +263,7 @@
     <section id="principles" class="section alt">
       <div class="wrap">
         <h2><span class="mono num">05</span> Principles</h2>
-        <div class="cards">
+        <div class="cards two">
           <article class="card">
             <p class="tag mono">01</p>
             <h3>Trust first, then autonomy</h3>
@@ -270,12 +272,17 @@
           <article class="card">
             <p class="tag mono">02</p>
             <h3>At your home</h3>
-            <p>Alterego runs on a computer you control. Your data stays there: it does not go through a service run by its developer.</p>
+            <p>Alterego runs on a computer you control, for one person with one archive. Your data stays there and does not go through a service run by its developer. That is why it also suits people bound by confidentiality, such as professionals: with local models, the data never leaves the office.</p>
           </article>
           <article class="card">
             <p class="tag mono">03</p>
             <h3>The models can be swapped</h3>
             <p>Language models are components, not the landlord: you choose which ones to use, local ones included.</p>
+          </article>
+          <article class="card">
+            <p class="tag mono">04</p>
+            <h3>Measured to work</h3>
+            <p>Every part has its tests and models are compared on the same cases. What you approve, correct or discard is measured too, to see where to improve.</p>
           </article>
         </div>
       </div>
