@@ -270,7 +270,7 @@
       <div class="wrap">
         <h2><span class="mono num">05</span> Architecture</h2>
         <p class="section-lead">How the data flows, in broad strokes. Everything runs on a computer you control.</p>
-        <figure class="arch" role="img" aria-label="Diagram: Alterego reads your services through the connectors on your computer, keeps their context in memory and makes you proposals; after your approval it acts on the same services through the same connectors. The language models get only the context they need.">
+        <figure class="arch" role="img" aria-label="Diagram: Alterego reads your services through the connectors on your computer, keeps their context in memory, where agents, built in or created by you, work and make you proposals; after your approval it acts on the same services through the same connectors. The language models get only the context they need.">
           <div class="arch-flow" aria-hidden="true">
             <div class="arch-node ext"><strong>Your services</strong><span>email, calendar, messages, work</span></div>
             <div class="arch-pair p1">
@@ -282,7 +282,9 @@
               <div class="arch-inner">
                 <div class="arch-node conn"><strong>Connectors</strong><span>read and act</span></div>
                 <span class="arch-arrow"></span>
-                <div class="arch-node"><strong>Memory</strong><span>notes, archive, index; tidied at night</span></div>
+                <div class="arch-node"><strong>Memory</strong><span>notes, archive, index</span></div>
+                <span class="arch-arrow both"></span>
+                <div class="arch-node agents"><strong>Agents</strong><span>built in and created by you</span></div>
                 <span class="arch-arrow"></span>
                 <div class="arch-node"><strong>Proposals</strong><span>replies, events, reminders</span></div>
                 <p class="arch-loop mono">approved actions, through the connectors</p>
@@ -300,10 +302,11 @@
           </div>
         </figure>
         <ul class="arch-points">
+          <li class="wide"><strong>Agents do the work.</strong> Some come with Alterego: one talks to people on your behalf, others tell you about messages waiting for a reply or commitments falling due, others tidy, summarise and link the memory at night and tell you in the morning what changed. Others you create in chat, to follow a goal over time, and you can read and edit them like notes. They all work on the same memory and speak to you with one voice.</li>
           <li><strong>Everything starts from your home.</strong> Alterego reads the services you connect and, after your approval, acts on those same services; nobody on the internet can connect to it.</li>
           <li><strong>Models propose, code decides.</strong> No model writes straight into your notes or sends messages: proposals go through fixed rules and, when needed, your approval.</li>
           <li><strong>Models get only what they need.</strong> Different tasks use different models, and each gets only the slice of context it needs, never the whole memory. With local models nothing leaves.</li>
-          <li><strong>Readable memory, with its history.</strong> Notes are text files on your computer that you can read and correct; every change stays in the history. At night Alterego tidies, summarises and links them, always locally, and in the morning tells you what changed. Voice transcription and the search index run locally.</li>
+          <li><strong>Readable memory, with its history.</strong> Notes are text files on your computer that you can read and correct; every change stays in the history. Voice transcription and the search index run locally.</li>
         </ul>
       </div>
     </section>
