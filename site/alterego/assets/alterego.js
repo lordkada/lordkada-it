@@ -58,10 +58,13 @@
     frame.src = src;
     frame.title = box.getAttribute("data-title") || "";
     box.replaceChild(frame, button);
-    frame.focus();
   }
 
-  if (button) button.addEventListener("click", open);
+  if (button) button.addEventListener("click", function () { open(); frame.focus(); });
+
+  // A "join the waiting list" link is already a request: open the form as well as scrolling to it.
+  var links = document.querySelectorAll("a.waitlist-link");
+  for (var i = 0; i < links.length; i++) links[i].addEventListener("click", open);
 
   // Tally reports the form's height through postMessage; follow it to avoid an inner scrollbar.
   window.addEventListener("message", function (event) {
